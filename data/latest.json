@@ -2,21 +2,13 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-11-28T04:54:27.059133Z",
-  "window_start": "2026-11-27T02:54:27.059133Z",
+  "generated_at": "2026-11-29T03:53:55.043913Z",
+  "window_start": "2026-11-28T01:53:55.043913Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 6,
+  "accounts_succeeded": 5,
   "failed_accounts": [
-    {
-      "username": "drfeifei",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "demishassabis",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
     {
       "username": "GaryMarcus",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
@@ -27,6 +19,18 @@
     },
     {
       "username": "maximelabonne",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "chipro",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "ilyasut",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "thsottiaux",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
@@ -45,7 +49,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 2,
+      "recent_count": 1,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -57,64 +61,165 @@
       "possibly_truncated": false
     },
     {
-      "username": "chipro",
+      "username": "drfeifei",
       "returned_count": 20,
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
     {
-      "username": "ilyasut",
+      "username": "demishassabis",
       "returned_count": 20,
-      "recent_count": 0,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "thsottiaux",
-      "returned_count": 20,
-      "recent_count": 0,
+      "recent_count": 7,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 2,
+  "tweet_count": 8,
   "tweets": [
     {
-      "id": "2126338532499247159",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-11-27T15:33:06.264000Z",
+      "id": "2126887123630338058",
+      "username": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at": "2026-11-29T03:53:00.582000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "RT @ysinjab: I really enjoyed reading this book by @rasbt. Great hands-on explanations of how reasoning models work, from inference time sc…",
-      "url": "https://x.com/rasbt/status/2126338532499247159",
+      "text": "RT @hopsoft: Wow! Gemini Neon is much better at complex programming than Claude models... faster too.",
+      "url": "https://x.com/demishassabis/status/2126887123630338058",
       "is_reply": false,
       "is_retweet": true,
       "public_metrics": {
         "like_count": 0,
         "reply_count": 0,
-        "retweet_count": 5,
+        "retweet_count": 7,
         "quote_count": 0
       }
     },
     {
-      "id": "2126329349477392889",
+      "id": "2126816593988731070",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-11-27T14:56:36.861000Z",
+      "created_at": "2026-11-28T23:12:45.005000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "I really enjoyed reading this book by @rasbt. Great hands-on explanations of how reasoning models work, from inference time scaling to reinforcement learning and knowledge distillation. It helps connect the dots between the different approaches to reasoning. https://t.co/ZT1Nuzs3Xc",
-      "url": "https://x.com/rasbt/status/2126329349477392889",
+      "text": "Whoa. Didn't have Google promoting distillation on my 2026 bingo card.\n\nIf you want a hands-on intro to distillation with working code examples, here's a good place to start:\n\nhttps://t.co/bPRyIU697f https://t.co/jQGTEm1S0S",
+      "url": "https://x.com/rasbt/status/2126816593988731070",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 69,
-        "reply_count": 3,
+        "like_count": 1125,
+        "reply_count": 57,
+        "retweet_count": 112,
+        "quote_count": 8
+      }
+    },
+    {
+      "id": "2126813758601175132",
+      "username": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at": "2026-11-28T23:01:28.996000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "To be clearer, I was more responding to this related post: the idea being a 'prefect' AI would help to monitor and keep the other AI/SI agents in a swarm (not the user) safely on track. https://t.co/vayiWisgIJ",
+      "url": "https://x.com/demishassabis/status/2126813758601175132",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 275,
+        "reply_count": 41,
         "retweet_count": 5,
-        "quote_count": 1
+        "quote_count": 6
+      }
+    },
+    {
+      "id": "2126802664591958209",
+      "username": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at": "2026-11-28T22:17:23.978000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.",
+      "url": "https://x.com/demishassabis/status/2126802664591958209",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 3018,
+        "reply_count": 226,
+        "retweet_count": 124,
+        "quote_count": 58
+      }
+    },
+    {
+      "id": "2126787897961648383",
+      "username": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at": "2026-11-28T21:18:43.339000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
+      "url": "https://x.com/demishassabis/status/2126787897961648383",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 18182,
+        "reply_count": 2080,
+        "retweet_count": 1383,
+        "quote_count": 349
+      }
+    },
+    {
+      "id": "2126776926606131382",
+      "username": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at": "2026-11-28T20:35:07.564000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "@demishassabis The idea you told me about of having a “Karen” AI that tells on any AI/SI doing naughty things makes a lot of sense",
+      "url": "https://x.com/demishassabis/status/2126776926606131382",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 2017,
+        "reply_count": 158,
+        "retweet_count": 98,
+        "quote_count": 48
+      }
+    },
+    {
+      "id": "2126642266974392495",
+      "username": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at": "2026-11-28T11:40:02.206000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Wow! Gemini Neon is much better at complex programming than Claude models... faster too.",
+      "url": "https://x.com/demishassabis/status/2126642266974392495",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 255,
+        "reply_count": 9,
+        "retweet_count": 7,
+        "quote_count": 3
+      }
+    },
+    {
+      "id": "2126547090897543250",
+      "username": "demishassabis",
+      "author_name": "Demis Hassabis",
+      "created_at": "2026-11-28T05:21:50.461000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @dhh: This has held up all week, so now Neon is my default driver for anything to do with systems work and optimization. It's the first…",
+      "url": "https://x.com/demishassabis/status/2126547090897543250",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 328,
+        "quote_count": 0
       }
     }
   ]
