@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-01T12:05:02.232913Z",
-  "window_start": "2026-11-30T10:05:02.232913Z",
+  "generated_at": "2026-12-02T18:25:08.718033Z",
+  "window_start": "2026-12-01T16:25:08.718033Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
@@ -50,7 +50,7 @@
     {
       "username": "karpathy",
       "returned_count": 20,
-      "recent_count": 2,
+      "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -64,7 +64,7 @@
     {
       "username": "AndrewYNg",
       "returned_count": 20,
-      "recent_count": 0,
+      "recent_count": 2,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     }
@@ -73,93 +73,93 @@
   "tweet_count": 5,
   "tweets": [
     {
-      "id": "2127554452055830864",
+      "id": "2128143357298004429",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-01T00:04:44.077000Z",
+      "created_at": "2026-12-02T15:04:50.028000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Anthropic has benefited enormously from publicly available research: the Transformer, scaling laws, and many training and post-training advances.\n\nSo the \"strong security to protect model weights and algorithmic secrets and crack down on distillation\" part of \"We Must Pace the https://t.co/YJcfPIJz0s",
-      "url": "https://x.com/rasbt/status/2127554452055830864",
+      "text": "People are comparing Amazon Ergo 1.1T with Kimi K3.1 Pro, which ranks slightly ahead on the Artificial Intelligence Index. \n\nBut to be fair, Kimi K3.1 Pro is also more than 2x bigger. https://t.co/RgcYh6uZJD",
+      "url": "https://x.com/rasbt/status/2128143357298004429",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 3436,
-        "reply_count": 119,
-        "retweet_count": 417,
-        "quote_count": 28
+        "like_count": 313,
+        "reply_count": 60,
+        "retweet_count": 16,
+        "quote_count": 5
       }
     },
     {
-      "id": "2127486918954795428",
+      "id": "2127904666168246741",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-11-30T19:36:22.931000Z",
+      "created_at": "2026-12-01T23:16:21.628000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Add a custom model option so I can plug in my local Qwen/Gemma on the DGX, and Antigravity becomes my one-stop shop :) https://t.co/qduYvLmbS1",
-      "url": "https://x.com/rasbt/status/2127486918954795428",
+      "text": "Monday: essays on pacing the frontier. 🐢\nTuesday: a frontier open-weight model drops. 🚀\nWhat a week 🤯 https://t.co/A51Z65HKb9",
+      "url": "https://x.com/rasbt/status/2127904666168246741",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 19,
-        "reply_count": 7,
-        "retweet_count": 0,
-        "quote_count": 0
+        "like_count": 1048,
+        "reply_count": 43,
+        "retweet_count": 98,
+        "quote_count": 5
       }
     },
     {
-      "id": "2127439959070277764",
-      "username": "karpathy",
-      "author_name": "Andrej Karpathy",
-      "created_at": "2026-11-30T16:29:46.822000Z",
+      "id": "2127895067151225017",
+      "username": "AndrewYNg",
+      "author_name": "Andrew Ng",
+      "created_at": "2026-12-01T22:38:13.044000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now…",
-      "url": "https://x.com/karpathy/status/2127439959070277764",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 2217,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2127410178278522968",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-11-30T14:31:26.528000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Wow, Antigravity feels like a straight-up ChatGPT/Codex clone.\n\nBut hey, that's a good thing. Familiar = convenient :)",
-      "url": "https://x.com/rasbt/status/2127410178278522968",
+      "text": "A great step for the open weight model movement!",
+      "url": "https://x.com/AndrewYNg/status/2127895067151225017",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 614,
-        "reply_count": 103,
-        "retweet_count": 9,
-        "quote_count": 3
+        "like_count": 3940,
+        "reply_count": 122,
+        "retweet_count": 167,
+        "quote_count": 14
       }
     },
     {
-      "id": "2127395811915145423",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-11-30T13:34:21.320000Z",
+      "id": "2127828099622695164",
+      "username": "AndrewYNg",
+      "author_name": "Andrew Ng",
+      "created_at": "2026-12-01T18:12:06.741000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the",
-      "url": "https://x.com/rasbt/status/2127395811915145423",
+      "text": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.\n\nFine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)",
+      "url": "https://x.com/AndrewYNg/status/2127828099622695164",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 16041,
-        "reply_count": 4976,
-        "retweet_count": 2217,
-        "quote_count": 2972
+        "like_count": 156319,
+        "reply_count": 5858,
+        "retweet_count": 13189,
+        "quote_count": 6935
+      }
+    },
+    {
+      "id": "2127808898597900493",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-01T16:55:48.860000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026.\n\nArchitecture-wise, it's a nice data point for the hybrid trend:\n\n- 4 Gated DeltaNet layers per full-attention layer (up from 3:1 in Olmo Hybrid)\n- No positional encodings at all, since the https://t.co/XqY3zB4M0v",
+      "url": "https://x.com/rasbt/status/2127808898597900493",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1203,
+        "reply_count": 57,
+        "retweet_count": 127,
+        "quote_count": 5
       }
     }
   ]
