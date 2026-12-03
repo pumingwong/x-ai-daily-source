@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-02T18:25:08.718033Z",
-  "window_start": "2026-12-01T16:25:08.718033Z",
+  "generated_at": "2026-12-03T22:15:32.271973Z",
+  "window_start": "2026-12-02T20:15:32.271973Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 3,
+  "accounts_succeeded": 6,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -23,18 +23,6 @@
     },
     {
       "username": "ai_explorer25",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "maximelabonne",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "chipro",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "ilyasut",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
@@ -57,109 +45,238 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 4,
+      "recent_count": 9,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
     {
       "username": "AndrewYNg",
       "returned_count": 20,
+      "recent_count": 0,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "maximelabonne",
+      "returned_count": 20,
       "recent_count": 2,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "chipro",
+      "returned_count": 20,
+      "recent_count": 0,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "ilyasut",
+      "returned_count": 20,
+      "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 5,
+  "tweet_count": 11,
   "tweets": [
     {
-      "id": "2128143357298004429",
+      "id": "2128538187324882994",
+      "username": "maximelabonne",
+      "author_name": "Maxime Labonne",
+      "created_at": "2026-12-03T17:13:44.842000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @xenovacom: Learn how LoRA fine-tuning works by training a language model 100% locally in your browser on WebGPU.\n\nNo Python or PyTorch.…",
+      "url": "https://x.com/maximelabonne/status/2128538187324882994",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 13,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128511153374482839",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-02T15:04:50.028000Z",
+      "created_at": "2026-12-03T15:26:19.446000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "People are comparing Amazon Ergo 1.1T with Kimi K3.1 Pro, which ranks slightly ahead on the Artificial Intelligence Index. \n\nBut to be fair, Kimi K3.1 Pro is also more than 2x bigger. https://t.co/RgcYh6uZJD",
-      "url": "https://x.com/rasbt/status/2128143357298004429",
+      "text": "How far behind the frontier are open-weight models? Some numbers to make things concrete. https://t.co/n2JX68ab3o",
+      "url": "https://x.com/rasbt/status/2128511153374482839",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 313,
-        "reply_count": 60,
-        "retweet_count": 16,
-        "quote_count": 5
+        "like_count": 561,
+        "reply_count": 62,
+        "retweet_count": 62,
+        "quote_count": 16
       }
     },
     {
-      "id": "2127904666168246741",
+      "id": "2128484118480495078",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-01T23:16:21.628000Z",
+      "created_at": "2026-12-03T13:38:53.825000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Monday: essays on pacing the frontier. 🐢\nTuesday: a frontier open-weight model drops. 🚀\nWhat a week 🤯 https://t.co/A51Z65HKb9",
-      "url": "https://x.com/rasbt/status/2127904666168246741",
+      "text": "For some short-term stress relief: the best open-weight models are still roughly 6 months behind the frontier in terms of general capabilities.\n\nSo if one of the big labs made a major cryptographic discovery and handles it responsibly, this gap could buy us some additional time https://t.co/zyTvgYcy09",
+      "url": "https://x.com/rasbt/status/2128484118480495078",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 1048,
-        "reply_count": 43,
-        "retweet_count": 98,
-        "quote_count": 5
+        "like_count": 193,
+        "reply_count": 25,
+        "retweet_count": 10,
+        "quote_count": 0
       }
     },
     {
-      "id": "2127895067151225017",
-      "username": "AndrewYNg",
-      "author_name": "Andrew Ng",
-      "created_at": "2026-12-01T22:38:13.044000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "A great step for the open weight model movement!",
-      "url": "https://x.com/AndrewYNg/status/2127895067151225017",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 3940,
-        "reply_count": 122,
-        "retweet_count": 167,
-        "quote_count": 14
-      }
-    },
-    {
-      "id": "2127828099622695164",
-      "username": "AndrewYNg",
-      "author_name": "Andrew Ng",
-      "created_at": "2026-12-01T18:12:06.741000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.\n\nFine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)",
-      "url": "https://x.com/AndrewYNg/status/2127828099622695164",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 156319,
-        "reply_count": 5858,
-        "retweet_count": 13189,
-        "quote_count": 6935
-      }
-    },
-    {
-      "id": "2127808898597900493",
+      "id": "2128475167688982571",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-01T16:55:48.860000Z",
+      "created_at": "2026-12-03T13:03:19.790000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Nice! A new suite of fully open models (275M to 2.7B). Basically a Pythia for 2026.\n\nArchitecture-wise, it's a nice data point for the hybrid trend:\n\n- 4 Gated DeltaNet layers per full-attention layer (up from 3:1 in Olmo Hybrid)\n- No positional encodings at all, since the https://t.co/XqY3zB4M0v",
-      "url": "https://x.com/rasbt/status/2127808898597900493",
+      "text": "For context see below (Prince deleted the response but grok found me a screenshot): https://t.co/eOcW71QC4v",
+      "url": "https://x.com/rasbt/status/2128475167688982571",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 1203,
-        "reply_count": 57,
-        "retweet_count": 127,
-        "quote_count": 5
+        "like_count": 170,
+        "reply_count": 6,
+        "retweet_count": 4,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2128472828781498852",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-03T12:54:02.151000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Behold the power of vagueposting https://t.co/1tVl5Ns2AM",
+      "url": "https://x.com/rasbt/status/2128472828781498852",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 11859,
+        "reply_count": 111,
+        "retweet_count": 682,
+        "quote_count": 82
+      }
+    },
+    {
+      "id": "2128416282550878503",
+      "username": "maximelabonne",
+      "author_name": "Maxime Labonne",
+      "created_at": "2026-12-03T09:09:20.479000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Learn how LoRA fine-tuning works by training a language model 100% locally in your browser on WebGPU.\n\nNo Python or PyTorch. Simply open a webpage, click train, and watch the model learn.\n\nBuilt using our new @huggingface/kernels library. https://t.co/1SCLkO0u5c",
+      "url": "https://x.com/maximelabonne/status/2128416282550878503",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 90,
+        "reply_count": 9,
+        "retweet_count": 13,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2128356573470744704",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-03T05:12:04.725000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @sudalairajkumar: 138 LLM architectures. One gallery.\n\nFrom GPT-2 to Amazon's Ergo 1.1T, @rasbt's LLM Architecture Gallery lets you expl…",
+      "url": "https://x.com/rasbt/status/2128356573470744704",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 35,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2128337419418337736",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-03T03:55:58.043000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "138 LLM architectures. One gallery.\n\nFrom GPT-2 to Amazon's Ergo 1.1T, @rasbt's LLM Architecture Gallery lets you explore and compare modern LLM architectures side by side.\n\nAn excellent visual learning resource!\n\nhttps://t.co/Wzw0t7t8LP\n\nHappy Learning! https://t.co/XjFDIGnOvq",
+      "url": "https://x.com/rasbt/status/2128337419418337736",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 206,
+        "reply_count": 9,
+        "retweet_count": 35,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2128337212819357795",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-03T03:55:08.786000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography:\n\nWe strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of",
+      "url": "https://x.com/rasbt/status/2128337212819357795",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 14988,
+        "reply_count": 851,
+        "retweet_count": 2462,
+        "quote_count": 1388
+      }
+    },
+    {
+      "id": "2128314083158249737",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-03T02:23:14.245000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Mark my words: Lean will overtake Python by 2030 :D (By LLMs, for LLMs.)",
+      "url": "https://x.com/rasbt/status/2128314083158249737",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1724,
+        "reply_count": 89,
+        "retweet_count": 140,
+        "quote_count": 17
+      }
+    },
+    {
+      "id": "2128252093400236223",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-02T22:16:54.735000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "The one issue I have with RSI discussion is that it assumes once someone reached RSI, it's game over for the other labs.\n\nBut RSI doesn't automatically mean faster progress and better models. RSI only helps if it beats today's AI-assisted human engineers. And even then, you are",
+      "url": "https://x.com/rasbt/status/2128252093400236223",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 377,
+        "reply_count": 59,
+        "retweet_count": 30,
+        "quote_count": 8
       }
     }
   ]
