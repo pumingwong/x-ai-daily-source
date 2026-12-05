@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-04T11:38:38.364281Z",
-  "window_start": "2026-12-03T09:38:38.364281Z",
+  "generated_at": "2026-12-05T04:40:10.664680Z",
+  "window_start": "2026-12-04T02:40:10.664680Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 6,
+  "accounts_succeeded": 3,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -15,6 +15,18 @@
     },
     {
       "username": "demishassabis",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "GaryMarcus",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "ai_explorer25",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "maximelabonne",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
@@ -45,7 +57,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 4,
+      "recent_count": 3,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -55,624 +67,63 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
-    },
-    {
-      "username": "GaryMarcus",
-      "returned_count": 20,
-      "recent_count": 17,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "ai_explorer25",
-      "returned_count": 20,
-      "recent_count": 11,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "maximelabonne",
-      "returned_count": 20,
-      "recent_count": 1,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 33,
+  "tweet_count": 3,
   "tweets": [
     {
-      "id": "2128779569402683730",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-04T09:12:54.814000Z",
+      "id": "2128927958647926911",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-04T19:02:33.567000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Check this too: https://t.co/QeO2sjTAVf",
-      "url": "https://x.com/ai_explorer25/status/2128779569402683730",
+      "text": "Follow-up number 2: \nNote that most of that 12 GB the 20B n-gram table, and we could outsource it to the SSD without incurring a big token/sec penalty. I just tried that via the --lazy-mode on setting in llama.cpp. https://t.co/uCSO5L3jGI",
+      "url": "https://x.com/rasbt/status/2128927958647926911",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
+        "like_count": 27,
+        "reply_count": 3,
         "retweet_count": 0,
         "quote_count": 0
       }
     },
     {
-      "id": "2128687174057132338",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-04T03:05:46.047000Z",
+      "id": "2128889828884250926",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-04T16:31:02.723000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "RT @WSJTech: OpenAI is falling behind internal targets it set for fourth-quarter revenue, ratcheting up pressure to improve its finances ah…",
-      "url": "https://x.com/GaryMarcus/status/2128687174057132338",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 105,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128683207180931310",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-04T02:50:00.270000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "best founders list to follow on X:\n\n@marclou → SaaS\n@tibo_maker → Serial Entrepreneurship\n@jackfriks → Micro apps\n@athcanft → iOS apps\n@wickedguro → Distribution Maxxing\n@robj3d3 → AI coding\n@illyism → SEO\n@ai_explorer25→ AI and Tech\n@gregisenberg → Startup Ideas",
-      "url": "https://x.com/ai_explorer25/status/2128683207180931310",
+      "text": "Another interesting follow-up tidbit:\nConcretely, when comparing Qwen3.8-35B-A3B (no n-gram) with Qwen4-35B-A3B, the latter uses about 12 GB more memory. https://t.co/rBNpLh3DBe",
+      "url": "https://x.com/rasbt/status/2128889828884250926",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 28,
-        "reply_count": 1,
-        "retweet_count": 7,
-        "quote_count": 1
-      }
-    },
-    {
-      "id": "2128682568178700521",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-04T02:47:27.920000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @dee_bosa: Nvidia's board brought Jensen Huang back on President Trump's word. Now @GaryMarcus says Trump is about to hit him with the \"…",
-      "url": "https://x.com/GaryMarcus/status/2128682568178700521",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 11,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128677603414585494",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-04T02:27:44.228000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Nvidia's board brought Jensen Huang back on President Trump's word. Now @GaryMarcus says Trump is about to hit him with the \"coffee boy, I hardly know you\" routine\n\nI pushed back with Trump's \"Babe Ruth of chips\" post but Gary wasn't having it: https://t.co/47eqUWSTUv",
-      "url": "https://x.com/GaryMarcus/status/2128677603414585494",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 120,
-        "reply_count": 22,
-        "retweet_count": 11,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128671105023877221",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-04T02:01:54.891000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "OpenAI is falling behind internal targets it set for fourth-quarter revenue, ratcheting up pressure to improve its finances ahead of a potential public listing https://t.co/ryW4oK7NIA",
-      "url": "https://x.com/GaryMarcus/status/2128671105023877221",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 457,
-        "reply_count": 64,
-        "retweet_count": 105,
-        "quote_count": 179
-      }
-    },
-    {
-      "id": "2128654061096534497",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-04T00:54:11.302000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @NatashaBertrand: NEW: Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, giving him a…",
-      "url": "https://x.com/GaryMarcus/status/2128654061096534497",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 643,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128650461863665851",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-04T00:39:53.178000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "I honestly don’t think Trump left the Nvidia Board much choice, but this tweet from Jensen Rehired day turned out to be exactly right.\n\nTrump totally fucked Nvidia.\n\nIran-war-level stupid.",
-      "url": "https://x.com/GaryMarcus/status/2128650461863665851",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 480,
-        "reply_count": 1,
-        "retweet_count": 65,
-        "quote_count": 1
-      }
-    },
-    {
-      "id": "2128648730551464295",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-04T00:33:00.401000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @carlquintanilla: The “Babe Ruth of our economy” today said he didn’t know NVIDIA was geopolitically important, didn’t know the Presiden…",
-      "url": "https://x.com/GaryMarcus/status/2128648730551464295",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 424,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128647837638390254",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-04T00:29:27.514000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "NEW: Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, giving him access to the nation’s nuclear secrets, and maintained a top-level clearance as recently as March of this year when he was named to President Trump’s Council of",
-      "url": "https://x.com/GaryMarcus/status/2128647837638390254",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 1530,
-        "reply_count": 83,
-        "retweet_count": 643,
-        "quote_count": 66
-      }
-    },
-    {
-      "id": "2128623024127594708",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T22:50:51.512000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Hawley slays Jensen’s testimony",
-      "url": "https://x.com/GaryMarcus/status/2128623024127594708",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 98,
-        "reply_count": 8,
-        "retweet_count": 14,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128599050878632115",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T21:15:35.844000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "looking forward to joining @dee_bosa to talk Nvidia and the AI bear case, shortly!",
-      "url": "https://x.com/GaryMarcus/status/2128599050878632115",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 33,
-        "reply_count": 2,
+        "like_count": 22,
+        "reply_count": 6,
         "retweet_count": 2,
-        "quote_count": 1
-      }
-    },
-    {
-      "id": "2128597214591361326",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T21:08:18.039000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Sen. Josh Hawley tells me Jensen Huang shouldn’t be running Nvidia — and his jaw was on the floor during Huang’s testimony https://t.co/GK2GIlw9py",
-      "url": "https://x.com/GaryMarcus/status/2128597214591361326",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 2722,
-        "reply_count": 308,
-        "retweet_count": 268,
-        "quote_count": 56
-      }
-    },
-    {
-      "id": "2128595637231108178",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T21:02:01.967000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "⚠️The good news on encryption is the RSA-2048 isn’t cracked yet, per breaking news @ft, but i am going disagree w @edzitron and others here. I do think there is potential for real harm if not addressed ⚠️\n\nI know Cloudflare’s Matthew Prince (@eastdakota) and think he is a (rare)",
-      "url": "https://x.com/GaryMarcus/status/2128595637231108178",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 178,
-        "reply_count": 26,
-        "retweet_count": 19,
-        "quote_count": 1
-      }
-    },
-    {
-      "id": "2128593711005327709",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T20:54:22.719000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Jensen Huang just admitted Nvidia chips are being smuggled into China. Meanwhile, the NSA and big tech are  telling the internet to upgrade its encryption immediately.\n\nBreaking down 2 big stories on DB LIVE in moments:\n- @_ram_ (Octahedron Capital) on $NVDA, $ANT &amp; Tesla/SpaceX",
-      "url": "https://x.com/GaryMarcus/status/2128593711005327709",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 81,
-        "reply_count": 3,
-        "retweet_count": 8,
-        "quote_count": 2
-      }
-    },
-    {
-      "id": "2128577217504641470",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T19:48:50.362000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Nvidia board must be shitting themselves. \n\nNot only did Jensen embarrass himself today at the Senate, but Trump is now distancing himself from the very man he forced them to rehire. \n\nShareholder lawsuits are going to be epic.\n\nAlso: the question everyone should be asking is: https://t.co/KzzQ6DUP6K",
-      "url": "https://x.com/GaryMarcus/status/2128577217504641470",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 4568,
-        "reply_count": 230,
-        "retweet_count": 867,
-        "quote_count": 58
-      }
-    },
-    {
-      "id": "2128574738662596877",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T19:38:59.360000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Creator search for agents. no subscription.",
-      "url": "https://x.com/ai_explorer25/status/2128574738662596877",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 47,
-        "reply_count": 4,
-        "retweet_count": 8,
         "quote_count": 0
       }
     },
     {
-      "id": "2128573552656105734",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T19:34:16.594000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Introducing @typesafeai Jev-powered Viral UGC Discovery\n\nFind high-performing creators for just $0.002 each. No more $199/mo influencer tools.\n\nYour AI agents can now:\n\n→ Search 10K+ TikTok, Instagram &amp; YouTube creators\n→ Analyze each creator's last 50 posts\n→ Discover small https://t.co/pbbIjfteBr",
-      "url": "https://x.com/ai_explorer25/status/2128573552656105734",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 229,
-        "reply_count": 33,
-        "retweet_count": 20,
-        "quote_count": 34
-      }
-    },
-    {
-      "id": "2128554451623350359",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T18:18:22.553000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "The “Babe Ruth of our economy” today said he didn’t know NVIDIA was geopolitically important, didn’t know the President owned the stock, didn’t think Alice Huang’s interest in him was weird and didn’t know if he has a security clearance.",
-      "url": "https://x.com/GaryMarcus/status/2128554451623350359",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 2052,
-        "reply_count": 169,
-        "retweet_count": 424,
-        "quote_count": 39
-      }
-    },
-    {
-      "id": "2128552758500606001",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T18:11:38.881000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Most apps make you learn them before they help you. \nTeaflask puts an AI agent inside the app that does the task for you. \n\nNo tour, no learning curve. Just a faster time to first useful thing. It's not a chatbot.\n\n It gets the job done. \n\nCongrats @RagavSachdeva",
-      "url": "https://x.com/ai_explorer25/status/2128552758500606001",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 38,
-        "reply_count": 3,
-        "retweet_count": 51,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128547005559460068",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T17:48:47.273000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "JENSEN HUANG: I've told my wife everything. And that's the most important thing\n\nCRAMER: I hope your wife can forgive you, but this isn't about that. This is about national security. Do you still have that security clearance?\n\nHUANG: I'm not sure, sir\n\nCRAMER: We will check into https://t.co/yFUiRinmmb",
-      "url": "https://x.com/GaryMarcus/status/2128547005559460068",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 792,
-        "reply_count": 39,
-        "retweet_count": 143,
-        "quote_count": 22
-      }
-    },
-    {
-      "id": "2128538187324882994",
-      "username": "maximelabonne",
-      "author_name": "Maxime Labonne",
-      "created_at": "2026-12-03T17:13:44.842000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @xenovacom: Learn how LoRA fine-tuning works by training a language model 100% locally in your browser on WebGPU.\n\nNo Python or PyTorch.…",
-      "url": "https://x.com/maximelabonne/status/2128538187324882994",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 19,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128527331019075916",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T16:30:36.497000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "best repo on GitHub, no debate\n\nhttps://t.co/aMCZjS4Xfb\n\nbuild your own git, docker, database, OS, even a game engine. this is how you actually learn",
-      "url": "https://x.com/ai_explorer25/status/2128527331019075916",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 32,
-        "reply_count": 3,
-        "retweet_count": 1,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128522896142483649",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T16:12:59.140000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "this is going straight into my bookmarks",
-      "url": "https://x.com/ai_explorer25/status/2128522896142483649",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 31,
-        "reply_count": 1,
-        "retweet_count": 16,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128521127953571900",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T16:05:57.571000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "You've nailed the visuals, but the voiceover still sounds like AI.\n\nHere's how to fix it in minutes.\n\nOur guide shows how to use audio tags and Voice Changer to control the emotion and delivery of AI voiceovers, plus tag examples to copy. https://t.co/4aT4f2PwS2",
-      "url": "https://x.com/ai_explorer25/status/2128521127953571900",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 137,
-        "reply_count": 32,
-        "retweet_count": 20,
-        "quote_count": 25
-      }
-    },
-    {
-      "id": "2128511153374482839",
+      "id": "2128877203689521377",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-03T15:26:19.446000Z",
+      "created_at": "2026-12-04T15:40:52.642000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "How far behind the frontier are open-weight models? Some numbers to make things concrete. https://t.co/n2JX68ab3o",
-      "url": "https://x.com/rasbt/status/2128511153374482839",
+      "text": "Good morning, Qwen4! What a week!\n\nLike Qwen3.6-35B-A3B, Qwen4 uses Gated DeltaNet in 30 of its 40 layers. In the other 10, Qwen4 moved from full gated attention to Qwen Sparse Attention (QSA). \n\nSure, Qwen3.8-Flash-Next used this architecture design previously, but Qwen4 now https://t.co/hWhk1qIrna",
+      "url": "https://x.com/rasbt/status/2128877203689521377",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 870,
-        "reply_count": 86,
-        "retweet_count": 107,
-        "quote_count": 29
-      }
-    },
-    {
-      "id": "2128494667524162021",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-03T14:20:48.913000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Everyone involved in this media push is evil! Using vagueposting and complex language to scare people about shit that is not actually a problem, ugly stuff",
-      "url": "https://x.com/GaryMarcus/status/2128494667524162021",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 2205,
-        "reply_count": 44,
-        "retweet_count": 179,
-        "quote_count": 13
-      }
-    },
-    {
-      "id": "2128485655898669201",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T13:45:00.374000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Dario Amodei, CEO of Anthropic, was asked what a young person who has just finished high school should do today.\n\nHis answer:\n\n«AI already knows how to do a junior lawyer’s job. A junior financial analyst’s. A junior consultant’s.\nWe can’t deny that it will also eliminate jobs, https://t.co/6nIceImRGr",
-      "url": "https://x.com/ai_explorer25/status/2128485655898669201",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 57,
-        "reply_count": 8,
-        "retweet_count": 12,
-        "quote_count": 2
-      }
-    },
-    {
-      "id": "2128484118480495078",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-03T13:38:53.825000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "For some short-term stress relief: the best open-weight models are still roughly 6 months behind the frontier in terms of general capabilities.\n\nSo if one of the big labs made a major cryptographic discovery and handles it responsibly, this gap could buy us some additional time https://t.co/zyTvgYcy09",
-      "url": "https://x.com/rasbt/status/2128484118480495078",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 232,
-        "reply_count": 29,
-        "retweet_count": 13,
-        "quote_count": 1
-      }
-    },
-    {
-      "id": "2128480808201756978",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T13:25:44.593000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Check this too: https://t.co/VDKAyrLanH",
-      "url": "https://x.com/ai_explorer25/status/2128480808201756978",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 0,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2128475167688982571",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-03T13:03:19.790000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "For context see below (Prince deleted the response but grok found me a screenshot): https://t.co/eOcW71QC4v",
-      "url": "https://x.com/rasbt/status/2128475167688982571",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 213,
-        "reply_count": 5,
-        "retweet_count": 6,
-        "quote_count": 1
-      }
-    },
-    {
-      "id": "2128472828781498852",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-03T12:54:02.151000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Behold the power of vagueposting https://t.co/1tVl5Ns2AM",
-      "url": "https://x.com/rasbt/status/2128472828781498852",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 14019,
-        "reply_count": 129,
-        "retweet_count": 778,
-        "quote_count": 96
-      }
-    },
-    {
-      "id": "2128470604303265817",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-03T12:45:11.794000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "This one is wild.\nJensen Huang just admitted his biggest miss.\n\nThe question: Why does Anthropic run on Google's TPUs instead of Nvidia?\n\nHis reply:\n\n\"Without Anthropic, why would there be any TPU growth at all? It's 100% Anthropic.\"\n\n\"There's only one Anthropic.\"\n\nThen he https://t.co/YDhvvhtc9n",
-      "url": "https://x.com/ai_explorer25/status/2128470604303265817",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 13,
-        "reply_count": 1,
-        "retweet_count": 0,
-        "quote_count": 0
+        "like_count": 910,
+        "reply_count": 105,
+        "retweet_count": 84,
+        "quote_count": 9
       }
     }
   ]
