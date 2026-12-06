@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-05T04:40:10.664680Z",
-  "window_start": "2026-12-04T02:40:10.664680Z",
+  "generated_at": "2026-12-06T04:14:14.479721Z",
+  "window_start": "2026-12-05T02:14:14.479721Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 3,
+  "accounts_succeeded": 4,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -40,10 +40,6 @@
     {
       "username": "thsottiaux",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "bcherny",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
     }
   ],
   "account_results": [
@@ -57,7 +53,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 3,
+      "recent_count": 4,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -67,63 +63,88 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
+    },
+    {
+      "username": "bcherny",
+      "returned_count": 20,
+      "recent_count": 0,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 3,
+  "tweet_count": 4,
   "tweets": [
     {
-      "id": "2128927958647926911",
+      "id": "2129294009923174659",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-04T19:02:33.567000Z",
+      "created_at": "2026-12-05T19:17:06.992000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Follow-up number 2: \nNote that most of that 12 GB the 20B n-gram table, and we could outsource it to the SSD without incurring a big token/sec penalty. I just tried that via the --lazy-mode on setting in llama.cpp. https://t.co/uCSO5L3jGI",
-      "url": "https://x.com/rasbt/status/2128927958647926911",
+      "text": "Hoping an open model that helps everyone actually apply the fixes comes sooner rather than later :)",
+      "url": "https://x.com/rasbt/status/2129294009923174659",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 27,
-        "reply_count": 3,
-        "retweet_count": 0,
+        "like_count": 165,
+        "reply_count": 16,
+        "retweet_count": 11,
         "quote_count": 0
       }
     },
     {
-      "id": "2128889828884250926",
+      "id": "2129264898932899987",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-04T16:31:02.723000Z",
+      "created_at": "2026-12-05T17:21:26.391000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Another interesting follow-up tidbit:\nConcretely, when comparing Qwen3.8-35B-A3B (no n-gram) with Qwen4-35B-A3B, the latter uses about 12 GB more memory. https://t.co/rBNpLh3DBe",
-      "url": "https://x.com/rasbt/status/2128889828884250926",
+      "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography https://t.co/LLcLRz2ghQ",
+      "url": "https://x.com/rasbt/status/2129264898932899987",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 22,
-        "reply_count": 6,
-        "retweet_count": 2,
-        "quote_count": 0
+        "like_count": 20596,
+        "reply_count": 1887,
+        "retweet_count": 3717,
+        "quote_count": 2739
       }
     },
     {
-      "id": "2128877203689521377",
+      "id": "2129235544391434373",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-04T15:40:52.642000Z",
+      "created_at": "2026-12-05T15:24:47.723000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Good morning, Qwen4! What a week!\n\nLike Qwen3.6-35B-A3B, Qwen4 uses Gated DeltaNet in 30 of its 40 layers. In the other 10, Qwen4 moved from full gated attention to Qwen Sparse Attention (QSA). \n\nSure, Qwen3.8-Flash-Next used this architecture design previously, but Qwen4 now https://t.co/hWhk1qIrna",
-      "url": "https://x.com/rasbt/status/2128877203689521377",
+      "text": "Same here: last week I \"complained\" that Antigravity had no \"Fork chat\" feature. Et voilà 👌\n\nThe Google team is really on top of things these days! 🔥 https://t.co/tKEOoJlRtp",
+      "url": "https://x.com/rasbt/status/2129235544391434373",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 910,
-        "reply_count": 105,
-        "retweet_count": 84,
-        "quote_count": 9
+        "like_count": 403,
+        "reply_count": 36,
+        "retweet_count": 13,
+        "quote_count": 2
+      }
+    },
+    {
+      "id": "2129215669229039637",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-05T14:05:49.115000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "I pointed out how broken the Google AI pricing page was and in just one week, they fixed it.\n\nThis is testament to how differently Google is operating in this race. They're listening to their users with a sense of urgency.\n\nShout out to the incredible work Logan (@OfficialLoganK) https://t.co/WgYPf2DoL6",
+      "url": "https://x.com/rasbt/status/2129215669229039637",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1854,
+        "reply_count": 146,
+        "retweet_count": 42,
+        "quote_count": 5
       }
     }
   ]
