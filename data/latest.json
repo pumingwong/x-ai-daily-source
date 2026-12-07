@@ -2,17 +2,13 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-06T04:14:14.479721Z",
-  "window_start": "2026-12-05T02:14:14.479721Z",
+  "generated_at": "2026-12-07T04:29:57.319965Z",
+  "window_start": "2026-12-06T02:29:57.319965Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
   "accounts_succeeded": 4,
   "failed_accounts": [
-    {
-      "username": "drfeifei",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
     {
       "username": "demishassabis",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
@@ -40,6 +36,10 @@
     {
       "username": "thsottiaux",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "bcherny",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
     }
   ],
   "account_results": [
@@ -53,7 +53,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 4,
+      "recent_count": 2,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -65,7 +65,7 @@
       "possibly_truncated": false
     },
     {
-      "username": "bcherny",
+      "username": "drfeifei",
       "returned_count": 20,
       "recent_count": 0,
       "timestamp_corrected_count": 0,
@@ -73,78 +73,42 @@
     }
   ],
   "warnings": [],
-  "tweet_count": 4,
+  "tweet_count": 2,
   "tweets": [
     {
-      "id": "2129294009923174659",
+      "id": "2129630532548046985",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-05T19:17:06.992000Z",
+      "created_at": "2026-12-06T17:34:20.238000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Hoping an open model that helps everyone actually apply the fixes comes sooner rather than later :)",
-      "url": "https://x.com/rasbt/status/2129294009923174659",
+      "text": "RT @dakshprajapat05: Bookmark this if you’re learning how LLMs actually work.\n\n@rasbt made a site where you can compare Qwen4 and Amazon Er…",
+      "url": "https://x.com/rasbt/status/2129630532548046985",
       "is_reply": false,
-      "is_retweet": false,
+      "is_retweet": true,
       "public_metrics": {
-        "like_count": 165,
-        "reply_count": 16,
-        "retweet_count": 11,
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5,
         "quote_count": 0
       }
     },
     {
-      "id": "2129264898932899987",
+      "id": "2129604716602552617",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-05T17:21:26.391000Z",
+      "created_at": "2026-12-06T15:51:45.237000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography https://t.co/LLcLRz2ghQ",
-      "url": "https://x.com/rasbt/status/2129264898932899987",
+      "text": "Bookmark this if you’re learning how LLMs actually work.\n\n@rasbt made a site where you can compare Qwen4 and Amazon Ergo side by side: diagrams, which parameters activate per token, and how much memory their context needs.\n\nhttps://t.co/XzC6u72X4f",
+      "url": "https://x.com/rasbt/status/2129604716602552617",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 20596,
-        "reply_count": 1887,
-        "retweet_count": 3717,
-        "quote_count": 2739
-      }
-    },
-    {
-      "id": "2129235544391434373",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-05T15:24:47.723000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Same here: last week I \"complained\" that Antigravity had no \"Fork chat\" feature. Et voilà 👌\n\nThe Google team is really on top of things these days! 🔥 https://t.co/tKEOoJlRtp",
-      "url": "https://x.com/rasbt/status/2129235544391434373",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 403,
-        "reply_count": 36,
-        "retweet_count": 13,
-        "quote_count": 2
-      }
-    },
-    {
-      "id": "2129215669229039637",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-05T14:05:49.115000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "I pointed out how broken the Google AI pricing page was and in just one week, they fixed it.\n\nThis is testament to how differently Google is operating in this race. They're listening to their users with a sense of urgency.\n\nShout out to the incredible work Logan (@OfficialLoganK) https://t.co/WgYPf2DoL6",
-      "url": "https://x.com/rasbt/status/2129215669229039637",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 1854,
-        "reply_count": 146,
-        "retweet_count": 42,
-        "quote_count": 5
+        "like_count": 62,
+        "reply_count": 1,
+        "retweet_count": 5,
+        "quote_count": 1
       }
     }
   ]
