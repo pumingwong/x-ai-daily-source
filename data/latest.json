@@ -2,17 +2,13 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-09T07:52:04.623405Z",
-  "window_start": "2026-12-08T05:52:04.623405Z",
+  "generated_at": "2026-12-10T11:29:58.446299Z",
+  "window_start": "2026-12-09T09:29:58.446299Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 3,
+  "accounts_succeeded": 4,
   "failed_accounts": [
-    {
-      "username": "drfeifei",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
     {
       "username": "demishassabis",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
@@ -57,7 +53,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 1,
+      "recent_count": 8,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -67,27 +63,160 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
+    },
+    {
+      "username": "drfeifei",
+      "returned_count": 20,
+      "recent_count": 0,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 1,
+  "tweet_count": 8,
   "tweets": [
     {
-      "id": "2130349240996237796",
+      "id": "2130739687555739946",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-08T17:10:13.685000Z",
+      "created_at": "2026-12-09T19:01:43.399000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "How LLMs build on each other XXL update. \nAdded a bunch of things including some of the newest models (Amazon Ergo, Qwen 4) https://t.co/hkaoTUG1C5",
-      "url": "https://x.com/rasbt/status/2130349240996237796",
+      "text": "RT @yajat_ai: I think learning to code is still important, maybe even more than before.\n\nAI can write the code, but understanding how thing…",
+      "url": "https://x.com/rasbt/status/2130739687555739946",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130737193488359613",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-09T18:51:48.767000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "The shorter version: learn how to do the work, so then you’ll be better at automating the work.",
+      "url": "https://x.com/rasbt/status/2130737193488359613",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 527,
-        "reply_count": 40,
+        "like_count": 65,
+        "reply_count": 4,
+        "retweet_count": 5,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130735713977249981",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-09T18:45:56.024000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "I think learning to code is still important, maybe even more than before.\n\nAI can write the code, but understanding how things work helps you catch mistakes, make better architectural decisions, debug issues and know when the agent is going in the wrong direction.\n\nThe goal",
+      "url": "https://x.com/rasbt/status/2130735713977249981",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 23,
+        "reply_count": 4,
+        "retweet_count": 1,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2130723116418818238",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-09T17:55:52.532000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Is it still worthwhile to learn how to code even though the agent can/will write it? \n\nI still believe you will get more out of the agent if you understand both the tool and the subject matter. So, I suggest a two-pronged approach:\n\n1. Understand code &amp; fundamentals to ask the",
+      "url": "https://x.com/rasbt/status/2130723116418818238",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 932,
+        "reply_count": 115,
+        "retweet_count": 83,
+        "quote_count": 15
+      }
+    },
+    {
+      "id": "2130696766928584803",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-09T16:11:10.324000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @ilovebatteries: chart of the day",
+      "url": "https://x.com/rasbt/status/2130696766928584803",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 6,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130695763147505990",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-09T16:07:11.004000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "chart of the day",
+      "url": "https://x.com/rasbt/status/2130695763147505990",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 70,
+        "reply_count": 0,
+        "retweet_count": 6,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2130689810566152230",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-09T15:43:31.798000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "@geron_labs Ah yes, that's a good call. That makes the jump even clearer. https://t.co/ji4Mk3AAMn",
+      "url": "https://x.com/rasbt/status/2130689810566152230",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 259,
+        "reply_count": 2,
+        "retweet_count": 15,
+        "quote_count": 7
+      }
+    },
+    {
+      "id": "2130668790702825665",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-09T14:20:00.272000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "OpenAI recently proposed pre-training loss as a proxy for LLM progress. So I plotted it against the Artificial Analysis Progress Index to get a glimpse of the post-training contributions.\n\n(Axes rescaled so the slopes for GPT-3.5 -&gt; GPT-4 match.)\n\nFrom GPT-4o to GPT-5.2, base https://t.co/HdGA5eDq1c",
+      "url": "https://x.com/rasbt/status/2130668790702825665",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 764,
+        "reply_count": 86,
         "retweet_count": 68,
-        "quote_count": 4
+        "quote_count": 20
       }
     }
   ]
