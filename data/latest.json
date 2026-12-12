@@ -2,19 +2,27 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-11T12:15:38.755122Z",
-  "window_start": "2026-12-10T10:15:38.755122Z",
+  "generated_at": "2026-12-12T12:25:57.557773Z",
+  "window_start": "2026-12-11T10:25:57.557773Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 6,
+  "accounts_succeeded": 4,
   "failed_accounts": [
     {
-      "username": "drfeifei",
+      "username": "demishassabis",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
-      "username": "demishassabis",
+      "username": "GaryMarcus",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "ai_explorer25",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "maximelabonne",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
@@ -38,587 +46,177 @@
     {
       "username": "karpathy",
       "returned_count": 20,
+      "recent_count": 2,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "rasbt",
+      "returned_count": 20,
+      "recent_count": 3,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "AndrewYNg",
+      "returned_count": 20,
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
     {
-      "username": "rasbt",
+      "username": "drfeifei",
       "returned_count": 20,
-      "recent_count": 1,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "AndrewYNg",
-      "returned_count": 20,
-      "recent_count": 1,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "GaryMarcus",
-      "returned_count": 20,
-      "recent_count": 12,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "ai_explorer25",
-      "returned_count": 20,
-      "recent_count": 14,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "maximelabonne",
-      "returned_count": 20,
-      "recent_count": 2,
+      "recent_count": 3,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 30,
+  "tweet_count": 8,
   "tweets": [
     {
-      "id": "2131351535917645995",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T11:32:59.416000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @linamkhan: Merging AI companies into a single entity is an astonishingly bad idea. \n\nA small number of firms already wield extraordinar…",
-      "url": "https://x.com/GaryMarcus/status/2131351535917645995",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 761,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131351270505975978",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T11:31:56.137000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "my iphone can ”see“ better than me in low light but that doesn’t mean it should drive a car.",
-      "url": "https://x.com/GaryMarcus/status/2131351270505975978",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 21,
-        "reply_count": 2,
-        "retweet_count": 2,
-        "quote_count": 1
-      }
-    },
-    {
-      "id": "2131347010372444285",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T11:15:00.442000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "BREAKING: Elon Musk says Tesla cars can see better than human eyes",
-      "url": "https://x.com/GaryMarcus/status/2131347010372444285",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 333,
-        "reply_count": 39,
-        "retweet_count": 22,
-        "quote_count": 5
-      }
-    },
-    {
-      "id": "2131343299889758571",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T11:00:15.794000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Anthropic’s new paper, if you actually read it, shows that it it requires $15 trilllion/year to maintain the current pace, per @ramez:",
-      "url": "https://x.com/GaryMarcus/status/2131343299889758571",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 49,
-        "reply_count": 3,
-        "retweet_count": 7,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131342358293746006",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T10:56:31.300000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "It’s a sad day when @beffjezos is more sensible than Time’s Person of the Year.",
-      "url": "https://x.com/GaryMarcus/status/2131342358293746006",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 23,
-        "reply_count": 5,
-        "retweet_count": 1,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131332835953062107",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T10:18:40.997000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "fuck that",
-      "url": "https://x.com/GaryMarcus/status/2131332835953062107",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 146,
-        "reply_count": 8,
-        "retweet_count": 18,
-        "quote_count": 2
-      }
-    },
-    {
-      "id": "2131317817194737902",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T09:19:00.246000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "JUST IN: Anthropic CEO Dario Amodei says merging AI companies into a single entity is an idea worth considering.",
-      "url": "https://x.com/GaryMarcus/status/2131317817194737902",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 1022,
-        "reply_count": 232,
-        "retweet_count": 79,
-        "quote_count": 108
-      }
-    },
-    {
-      "id": "2131233566940127523",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T03:44:13.420000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "I did my best to understand this Anthropic Institute paper. Using their best fit to the data + actual R&amp;D spend, it shows no takeoff. Indeed, it shows harsh diminishing returns. It requires $15 Trillion in annual Anthropic R&amp;D to maintain the current pace in 2030. \n\nI've updated https://t.co/QCJCL1ScPj",
-      "url": "https://x.com/GaryMarcus/status/2131233566940127523",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 483,
-        "reply_count": 36,
-        "retweet_count": 47,
-        "quote_count": 14
-      }
-    },
-    {
-      "id": "2131231064521908448",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T03:34:16.797000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "“The Warning Signs Flashing Red About America’s Unprecedented Bet on AI\nSigns of strain in the AI build-out include slowing construction at some data centers, soaring default risks, rising interest rates and more cautious backers”\n\n-@anissagardizy8 @WSJ https://t.co/cxscVgBdQl",
-      "url": "https://x.com/GaryMarcus/status/2131231064521908448",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 114,
-        "reply_count": 12,
-        "retweet_count": 26,
-        "quote_count": 2
-      }
-    },
-    {
-      "id": "2131219922168746138",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-11T02:50:00.253000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "list of 15 best AI researchers on X:\n\n1. @karpathy — Andrej Karpathy\n2. @rasbt — Sebastian Raschka\n3. @AndrewYNg — Andrew Ng\n4. @drfeifei — Fei-Fei Li\n5. @demishassabis  — Demis Hassabis\n6. @GaryMarcus  — Gary Marcus\n7.  @ai_explorer25   — AI Explorer\n8.  @maximelabonne  — Maxime",
-      "url": "https://x.com/ai_explorer25/status/2131219922168746138",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 77,
-        "reply_count": 5,
-        "retweet_count": 13,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131182493982228763",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-11T00:21:16.678000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Merging AI companies into a single entity is an astonishingly bad idea. \n\nA small number of firms already wield extraordinary power over these technologies. The last thing we need is to further concentrate their power. Doing so would give them dangerous levels of control over the",
-      "url": "https://x.com/GaryMarcus/status/2131182493982228763",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 4919,
-        "reply_count": 202,
-        "retweet_count": 761,
-        "quote_count": 89
-      }
-    },
-    {
-      "id": "2131175945411469770",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T23:55:15.377000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "your character looks different in every shot?\n\nask for a series. it keeps them the same.",
-      "url": "https://x.com/ai_explorer25/status/2131175945411469770",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 26,
-        "reply_count": 2,
-        "retweet_count": 22,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131174363575795910",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T23:48:58.238000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Kling Image 4.0 is now on Monid, and it's 100% free right now.\n\nYour agent can make ad-ready images from one sentence.\n\nTry it at https://t.co/fhqoglSDNI\n\n&gt; 2K, 4K or 8K\n&gt; Up to 9 images from one prompt\n&gt; A 2 to 10 image series that keeps the same product\n\nNo subscriptions. Just https://t.co/DsqgKubgEc",
-      "url": "https://x.com/ai_explorer25/status/2131174363575795910",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 160,
-        "reply_count": 36,
-        "retweet_count": 28,
-        "quote_count": 40
-      }
-    },
-    {
-      "id": "2131173643292156016",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T23:46:06.509000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "I was too lazy to understand how X algo works that too daily changes.\n\nNow this will help me a lot. Thanks for this @notmiramurati",
-      "url": "https://x.com/ai_explorer25/status/2131173643292156016",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 6,
-        "reply_count": 1,
-        "retweet_count": 0,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131166017732637035",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T23:15:48.434000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "X algorithm update\n\nyou probably missed it. it changes almost daily\n\nso i built https://t.co/gm3lf4GOPY\n\n• track updates live and get notified as they happen\n• every update in plain English (and comics!)\n• what it means for your content\n• tips on what to post https://t.co/FENM3auh2D",
-      "url": "https://x.com/ai_explorer25/status/2131166017732637035",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 407,
-        "reply_count": 183,
-        "retweet_count": 55,
-        "quote_count": 49
-      }
-    },
-    {
-      "id": "2131164355777700156",
-      "username": "AndrewYNg",
-      "author_name": "Andrew Ng",
-      "created_at": "2026-12-10T23:09:12.193000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Companies are spending billions to make AI smarter than people. We need an equal effort to make people smarter with AI. That's why I'm building @learnvectorai, a frontier human development lab. \n\nThanks @jeremyakahn for the conversation. https://t.co/FHp5jomgvw",
-      "url": "https://x.com/AndrewYNg/status/2131164355777700156",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 4118,
-        "reply_count": 275,
-        "retweet_count": 449,
-        "quote_count": 60
-      }
-    },
-    {
-      "id": "2131155637589655719",
-      "username": "maximelabonne",
-      "author_name": "Maxime Labonne",
-      "created_at": "2026-12-10T22:34:33.615000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "these decision evals are getting out of control 👀",
-      "url": "https://x.com/maximelabonne/status/2131155637589655719",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 39,
-        "reply_count": 2,
-        "retweet_count": 1,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131141822860906961",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-10T21:39:39.927000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Dario should be modelled as someone possessed by the AI singleton trying to overconcentrate power\n\nHe is a puppet of Roko's Basilisk and cannot be trusted with immense power",
-      "url": "https://x.com/GaryMarcus/status/2131141822860906961",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 199,
-        "reply_count": 12,
-        "retweet_count": 12,
-        "quote_count": 2
-      }
-    },
-    {
-      "id": "2131109838411518099",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T19:32:34.240000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "If you sell to developers, check what ChatGPT cites before you write your copy.\n\nReddit is the #1 source ChatGPT cites. YouTube is #1 in Google AI Overviews.\n\nOpenGrowth finds both for free. You can do the same.",
-      "url": "https://x.com/ai_explorer25/status/2131109838411518099",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 50,
-        "reply_count": 6,
-        "retweet_count": 21,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131109401692176786",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T19:30:50.118000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "We hit 2.5M views with Free Social API.\n\nNow we're open sourcing OpenGrowth, the playbook top AI startups use to grow:\n\n&gt;reverse-reddit: get into the #1 source ChatGPT cites\n&gt;reverse-youtube: get into the #1 source in Google AI Overviews\n&gt;reverse-ugc: copy how Wispr Flow got https://t.co/ORbXfuiPyH",
-      "url": "https://x.com/ai_explorer25/status/2131109401692176786",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 517,
-        "reply_count": 82,
-        "retweet_count": 52,
-        "quote_count": 54
-      }
-    },
-    {
-      "id": "2131109401054556181",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T19:30:49.966000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @WarpBuilds: Agents push 100x the code, and your CI bill grows with every push.\n\nToday we’re launching Persistent Runners on WarpBuild f…",
-      "url": "https://x.com/ai_explorer25/status/2131109401054556181",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 69,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131087077173580018",
-      "username": "maximelabonne",
-      "author_name": "Maxime Labonne",
-      "created_at": "2026-12-10T18:02:07.538000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Today, we're releasing the most complex and economically valuable benchmark ever made - Clash Royale Bench.\n\nWe tested 8 decision models against each other on this seemingly simple video game which tests strategy &amp; high stakes decision making.\n\nd1.3 Ultra by @liquidai came on https://t.co/fFx6zktwkf",
-      "url": "https://x.com/maximelabonne/status/2131087077173580018",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 800,
-        "reply_count": 44,
-        "retweet_count": 26,
-        "quote_count": 20
-      }
-    },
-    {
-      "id": "2131080373824049547",
-      "username": "GaryMarcus",
-      "author_name": "Gary Marcus",
-      "created_at": "2026-12-10T17:35:29.335000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Anthropic CEO Dario Amodei says MERGING SI companies into a single entity is an idea worth considering.\n\n“You could merge all the companies into one company. I don't know if that would be great from a market or consumer perspective, but it's definitely one approach you should https://t.co/X0rF1Km5hF",
-      "url": "https://x.com/GaryMarcus/status/2131080373824049547",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 447,
-        "reply_count": 422,
-        "retweet_count": 66,
-        "quote_count": 293
-      }
-    },
-    {
-      "id": "2131056545165418919",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T16:00:48.140000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Agents push 100x the code, and your CI bill grows with every push.\n\nToday we’re launching Persistent Runners on WarpBuild for macOS and Linux. Your next build starts where the last one left off.\n\n→ Up to 4.8x faster than GitHub-hosted runners\n→ Cuts your CI time and bill by 50% https://t.co/P6O150pUN4",
-      "url": "https://x.com/ai_explorer25/status/2131056545165418919",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 293,
-        "reply_count": 154,
-        "retweet_count": 69,
-        "quote_count": 117
-      }
-    },
-    {
-      "id": "2131041432001733068",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T15:00:44.881000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @ai_explorer25: Best accounts to follow from each frontier lab to stay constantly up to date\n\nAnthropic\n@karpathy -must-follow account f…",
-      "url": "https://x.com/ai_explorer25/status/2131041432001733068",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 15,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131031933492531492",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T14:23:00.260000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Claude FULL COURSE 1 HOUR (Build &amp; Automate Anything) https://t.co/izAclPHxeG",
-      "url": "https://x.com/ai_explorer25/status/2131031933492531492",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 117,
-        "reply_count": 1,
-        "retweet_count": 18,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131031386173661613",
+      "id": "2131546655342362767",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-10T14:20:49.769000Z",
+      "created_at": "2026-12-12T00:28:19.512000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "I spent a whole year on the Reasoning From Scratch book (built around Qwen), and it was a ton of work.\n\nHuge fan of Olmo and the Allen AI team; please just don't make me rewrite the whole thing...\n\nOn a serious note, huge thanks to @ClementDelangue, @Thom_Wolf, and the Hugging",
-      "url": "https://x.com/rasbt/status/2131031386173661613",
+      "text": "Nice! Base model releases are rarer than we want them to be. (PS: This one happens to be a looped transformer).\n\nFrom the model card:\n- 24 layers; the middle 12 run 3 times with shared weights (48 layer applications per token)\n- Mixture-of-Experts (MoE), 8 of 128 experts per https://t.co/rTOshmHQjU",
+      "url": "https://x.com/rasbt/status/2131546655342362767",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 404,
-        "reply_count": 30,
-        "retweet_count": 21,
+        "like_count": 1179,
+        "reply_count": 43,
+        "retweet_count": 148,
+        "quote_count": 10
+      }
+    },
+    {
+      "id": "2131512385060155713",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-11T22:12:08.840000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface.\nhttps://t.co/feEgW3xvXl",
+      "url": "https://x.com/rasbt/status/2131512385060155713",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 5038,
+        "reply_count": 176,
+        "retweet_count": 583,
+        "quote_count": 241
+      }
+    },
+    {
+      "id": "2131509732435533825",
+      "username": "drfeifei",
+      "author_name": "Fei-Fei Li",
+      "created_at": "2026-12-11T22:01:36.405000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "In 1955, when asked who owned the polio vaccine patent, scientist Jonas Salk answered: “Well, the people, I would say. There is no patent. Could you patent the sun?” 🌞 https://t.co/OYIFP3Z19G",
+      "url": "https://x.com/drfeifei/status/2131509732435533825",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 808,
+        "reply_count": 34,
+        "retweet_count": 109,
+        "quote_count": 12
+      }
+    },
+    {
+      "id": "2131441570205544828",
+      "username": "drfeifei",
+      "author_name": "Fei-Fei Li",
+      "created_at": "2026-12-11T17:30:45.263000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @theworldlabs: Darkroom and Splat Lens are now live in the Atlas web app.\n\nUse Darkroom to generate and riff on images of a space, then…",
+      "url": "https://x.com/drfeifei/status/2131441570205544828",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 28,
         "quote_count": 0
       }
     },
     {
-      "id": "2131030281109000575",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T14:16:26.301000Z",
+      "id": "2131440807098110165",
+      "username": "drfeifei",
+      "author_name": "Fei-Fei Li",
+      "created_at": "2026-12-11T17:27:43.324000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Rate any AI agent tool by one thing: what happens when nobody is typing? 😅\n\nMost do nothing. @tryAlanAI Pilots wake on a schedule, a failed CI run, a new PR or a webhook, plan\nthe work, run the coding sessions and check them. 🔑",
-      "url": "https://x.com/ai_explorer25/status/2131030281109000575",
+      "text": "Darkroom and Splat Lens are now live in the Atlas web app.\n\nUse Darkroom to generate and riff on images of a space, then bring them into 3D.\n\nUse Splat Lens to move the camera through your splat, frame the shot, and capture stills + video. https://t.co/aZpnCYPab3",
+      "url": "https://x.com/drfeifei/status/2131440807098110165",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 92,
-        "reply_count": 4,
-        "retweet_count": 23,
+        "like_count": 129,
+        "reply_count": 27,
+        "retweet_count": 28,
+        "quote_count": 7
+      }
+    },
+    {
+      "id": "2131430554851811792",
+      "username": "karpathy",
+      "author_name": "Andrej Karpathy",
+      "created_at": "2026-12-11T16:46:58.998000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
+      "url": "https://x.com/karpathy/status/2131430554851811792",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 244,
         "quote_count": 0
       }
     },
     {
-      "id": "2131026165918015844",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T14:00:05.163000Z",
+      "id": "2131404621071413378",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-11T15:03:55.903000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Today we're launching Alan Pilots. Proactive agents for your engineering team.\n\nThey don't wait for a prompt. They wake up on their own and get real work done, from prod support and small fixes to SOC2. They even made this whole launch video!\n\nComment \"PILOTS\" and we'll send you https://t.co/8cAE1MIIpr",
-      "url": "https://x.com/ai_explorer25/status/2131026165918015844",
+      "text": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs https://t.co/v3h0EXEfCh",
+      "url": "https://x.com/rasbt/status/2131404621071413378",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 166,
-        "reply_count": 138,
-        "retweet_count": 21,
-        "quote_count": 42
+        "like_count": 544,
+        "reply_count": 65,
+        "retweet_count": 51,
+        "quote_count": 10
       }
     },
     {
-      "id": "2131016390564065303",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-10T13:21:14.537000Z",
+      "id": "2131377461447274550",
+      "username": "karpathy",
+      "author_name": "Andrej Karpathy",
+      "created_at": "2026-12-11T13:16:00.544000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "STEVE JOBS GOT FIRED FROM APPLE.  \n\nThen he walked straight into MIT and dropped the most raw, unfiltered 60-minute business masterclass ever recorded.      \n  \nZero PR bullshit. Zero image to protect.        \n\nJust pure, brutal honesty from the man who built Apple once and was https://t.co/10WAz7Xi3K",
-      "url": "https://x.com/ai_explorer25/status/2131016390564065303",
+      "text": "Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show that 21st century leisure technology—social media, in particular—is significantly more likely to be regretted “often” or “always” than any form of leisure https://t.co/Aq3RmYQ6b7",
+      "url": "https://x.com/karpathy/status/2131377461447274550",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 40,
-        "reply_count": 1,
-        "retweet_count": 9,
-        "quote_count": 0
+        "like_count": 1418,
+        "reply_count": 87,
+        "retweet_count": 244,
+        "quote_count": 80
       }
     }
   ]
