@@ -2,13 +2,17 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-12T12:25:57.557773Z",
-  "window_start": "2026-12-11T10:25:57.557773Z",
+  "generated_at": "2026-12-13T10:12:10.771689Z",
+  "window_start": "2026-12-12T08:12:10.771689Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 4,
+  "accounts_succeeded": 3,
   "failed_accounts": [
+    {
+      "username": "drfeifei",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
     {
       "username": "demishassabis",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
@@ -46,14 +50,14 @@
     {
       "username": "karpathy",
       "returned_count": 20,
-      "recent_count": 2,
+      "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 3,
+      "recent_count": 1,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -63,160 +67,27 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
-    },
-    {
-      "username": "drfeifei",
-      "returned_count": 20,
-      "recent_count": 3,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 8,
+  "tweet_count": 1,
   "tweets": [
     {
-      "id": "2131546655342362767",
+      "id": "2131776486914814394",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-12T00:28:19.512000Z",
+      "created_at": "2026-12-12T15:41:35.629000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Nice! Base model releases are rarer than we want them to be. (PS: This one happens to be a looped transformer).\n\nFrom the model card:\n- 24 layers; the middle 12 run 3 times with shared weights (48 layer applications per token)\n- Mixture-of-Experts (MoE), 8 of 128 experts per https://t.co/rTOshmHQjU",
-      "url": "https://x.com/rasbt/status/2131546655342362767",
+      "text": "I was curious how much latency the extra passes add, so I just tested this on my DGX Spark with vLLM.\n\nWith a 4,096-token prompt, I got the following decoding speeds.\n\n1 pass: 68.0 tokens/s\n2 passes: 48.6 tokens/s\n3 passes: 37.8 tokens/s\n\nNote that the default is 3 passes. Even",
+      "url": "https://x.com/rasbt/status/2131776486914814394",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 1179,
-        "reply_count": 43,
-        "retweet_count": 148,
-        "quote_count": 10
-      }
-    },
-    {
-      "id": "2131512385060155713",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-11T22:12:08.840000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "We’re releasing Inkling 2 Mini Base to enable open research into how model character and alignment are shaped by training. Available on Tinker and @huggingface.\nhttps://t.co/feEgW3xvXl",
-      "url": "https://x.com/rasbt/status/2131512385060155713",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 5038,
-        "reply_count": 176,
-        "retweet_count": 583,
-        "quote_count": 241
-      }
-    },
-    {
-      "id": "2131509732435533825",
-      "username": "drfeifei",
-      "author_name": "Fei-Fei Li",
-      "created_at": "2026-12-11T22:01:36.405000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "In 1955, when asked who owned the polio vaccine patent, scientist Jonas Salk answered: “Well, the people, I would say. There is no patent. Could you patent the sun?” 🌞 https://t.co/OYIFP3Z19G",
-      "url": "https://x.com/drfeifei/status/2131509732435533825",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 808,
-        "reply_count": 34,
-        "retweet_count": 109,
-        "quote_count": 12
-      }
-    },
-    {
-      "id": "2131441570205544828",
-      "username": "drfeifei",
-      "author_name": "Fei-Fei Li",
-      "created_at": "2026-12-11T17:30:45.263000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @theworldlabs: Darkroom and Splat Lens are now live in the Atlas web app.\n\nUse Darkroom to generate and riff on images of a space, then…",
-      "url": "https://x.com/drfeifei/status/2131441570205544828",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 28,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131440807098110165",
-      "username": "drfeifei",
-      "author_name": "Fei-Fei Li",
-      "created_at": "2026-12-11T17:27:43.324000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Darkroom and Splat Lens are now live in the Atlas web app.\n\nUse Darkroom to generate and riff on images of a space, then bring them into 3D.\n\nUse Splat Lens to move the camera through your splat, frame the shot, and capture stills + video. https://t.co/aZpnCYPab3",
-      "url": "https://x.com/drfeifei/status/2131440807098110165",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 129,
-        "reply_count": 27,
-        "retweet_count": 28,
-        "quote_count": 7
-      }
-    },
-    {
-      "id": "2131430554851811792",
-      "username": "karpathy",
-      "author_name": "Andrej Karpathy",
-      "created_at": "2026-12-11T16:46:58.998000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @DKThomp: Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show t…",
-      "url": "https://x.com/karpathy/status/2131430554851811792",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 244,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2131404621071413378",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-11T15:03:55.903000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "I’ve been seeing images and hype around Anthropic’s model 7’s that shows a relatively big leap in performance without Chain of Thought (CoT) due to a recurrent looped transformer architecture. Looks impressive, and what we can conclude is that looped transformer designs https://t.co/v3h0EXEfCh",
-      "url": "https://x.com/rasbt/status/2131404621071413378",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 544,
-        "reply_count": 65,
-        "retweet_count": 51,
-        "quote_count": 10
-      }
-    },
-    {
-      "id": "2131377461447274550",
-      "username": "karpathy",
-      "author_name": "Andrej Karpathy",
-      "created_at": "2026-12-11T13:16:00.544000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Today’s post: THERE IS SOMETHING VERY STRANGE ABOUT 21ST CENTURY LEISURE\n\nWorking with the polling company Verasight, I show that 21st century leisure technology—social media, in particular—is significantly more likely to be regretted “often” or “always” than any form of leisure https://t.co/Aq3RmYQ6b7",
-      "url": "https://x.com/karpathy/status/2131377461447274550",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 1418,
-        "reply_count": 87,
-        "retweet_count": 244,
-        "quote_count": 80
+        "like_count": 23,
+        "reply_count": 7,
+        "retweet_count": 0,
+        "quote_count": 2
       }
     }
   ]
