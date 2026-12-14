@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-13T10:12:10.771689Z",
-  "window_start": "2026-12-12T08:12:10.771689Z",
+  "generated_at": "2026-12-14T10:57:23.207662Z",
+  "window_start": "2026-12-13T08:57:23.207662Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 3,
+  "accounts_succeeded": 6,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -32,18 +32,6 @@
     {
       "username": "chipro",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "ilyasut",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "thsottiaux",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "bcherny",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
     }
   ],
   "account_results": [
@@ -67,27 +55,192 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
+    },
+    {
+      "username": "ilyasut",
+      "returned_count": 20,
+      "recent_count": 0,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "thsottiaux",
+      "returned_count": 20,
+      "recent_count": 8,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "bcherny",
+      "returned_count": 20,
+      "recent_count": 0,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 1,
+  "tweet_count": 9,
   "tweets": [
     {
-      "id": "2131776486914814394",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-12T15:41:35.629000Z",
+      "id": "2132375249044042232",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-14T07:20:51.645000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "I was curious how much latency the extra passes add, so I just tested this on my DGX Spark with vLLM.\n\nWith a 4,096-token prompt, I got the following decoding speeds.\n\n1 pass: 68.0 tokens/s\n2 passes: 48.6 tokens/s\n3 passes: 37.8 tokens/s\n\nNote that the default is 3 passes. Even",
-      "url": "https://x.com/rasbt/status/2131776486914814394",
+      "text": "In a perfect balance of purpose and play, people are doing a lot more science &amp; math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
+      "url": "https://x.com/thsottiaux/status/2132375249044042232",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 23,
-        "reply_count": 7,
-        "retweet_count": 0,
-        "quote_count": 2
+        "like_count": 7562,
+        "reply_count": 1623,
+        "retweet_count": 209,
+        "quote_count": 75
+      }
+    },
+    {
+      "id": "2132339597275463889",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-14T04:59:11.601000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Will select randomly from DMs over next hour.",
+      "url": "https://x.com/thsottiaux/status/2132339597275463889",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 3403,
+        "reply_count": 1045,
+        "retweet_count": 141,
+        "quote_count": 50
+      }
+    },
+    {
+      "id": "2132339476580172101",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-14T04:58:42.825000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 17344,
+        "reply_count": 6773,
+        "retweet_count": 1237,
+        "quote_count": 835
+      }
+    },
+    {
+      "id": "2132291531868664038",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-14T01:48:11.915000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @AdamHoltererer: 3X confirmed https://t.co/Zf4hzlrCWK",
+      "url": "https://x.com/thsottiaux/status/2132291531868664038",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 38,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2132270030339580035",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-14T00:22:45.551000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Some fun things people said or tried https://t.co/NmoYpGS7jB",
+      "url": "https://x.com/thsottiaux/status/2132270030339580035",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 616,
+        "reply_count": 135,
+        "retweet_count": 13,
+        "quote_count": 3
+      }
+    },
+    {
+      "id": "2132249822157762574",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-13T23:02:27.545000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "3X confirmed https://t.co/Zf4hzlrCWK",
+      "url": "https://x.com/thsottiaux/status/2132249822157762574",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1431,
+        "reply_count": 50,
+        "retweet_count": 38,
+        "quote_count": 18
+      }
+    },
+    {
+      "id": "2132238759802675613",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-13T22:18:30.074000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Ended up handing out 600 codes. Here is a small recap of what happened. https://t.co/rpq96BXRVx",
+      "url": "https://x.com/thsottiaux/status/2132238759802675613",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 5520,
+        "reply_count": 1767,
+        "retweet_count": 128,
+        "quote_count": 131
+      }
+    },
+    {
+      "id": "2132237310758633485",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-13T22:12:44.595000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "@thomasahle @AdamHoltererer Do your magic.",
+      "url": "https://x.com/thsottiaux/status/2132237310758633485",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 845,
+        "reply_count": 87,
+        "retweet_count": 5,
+        "quote_count": 3
+      }
+    },
+    {
+      "id": "2132133060837769481",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-13T15:18:29.477000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "By popular request, here’s the US/China &lt;-&gt; Europe version of my chart showing how open-weight LLMs build on each other. https://t.co/s6LzmPxBro",
+      "url": "https://x.com/rasbt/status/2132133060837769481",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 983,
+        "reply_count": 72,
+        "retweet_count": 135,
+        "quote_count": 13
       }
     }
   ]
