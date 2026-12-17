@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-16T10:16:14.240572Z",
-  "window_start": "2026-12-15T08:16:14.240572Z",
+  "generated_at": "2026-12-17T03:28:07.773677Z",
+  "window_start": "2026-12-16T01:28:07.773677Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 4,
+  "accounts_succeeded": 3,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -40,6 +40,10 @@
     {
       "username": "thsottiaux",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "bcherny",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
     }
   ],
   "account_results": [
@@ -53,7 +57,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 6,
+      "recent_count": 1,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -63,124 +67,27 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
-    },
-    {
-      "username": "bcherny",
-      "returned_count": 20,
-      "recent_count": 0,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 6,
+  "tweet_count": 1,
   "tweets": [
     {
-      "id": "2132959910086238448",
+      "id": "2133220068377157641",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-15T22:04:05.700000Z",
+      "created_at": "2026-12-16T15:17:52.270000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "And yes, frontier labs benefit(ted) too. Without open research, there wouldn't be the transformer architecture (and many downstream improvements) to build on.",
-      "url": "https://x.com/rasbt/status/2132959910086238448",
+      "text": "Ok, the independent numbers are in: Kimi remains open-weight king for now, but the new DeepSeek V4.1 still leads in efficiency.\n\nThe best open source model is still 106 days behind the proprietary models’ frontier. https://t.co/uqHrvhfvOu",
+      "url": "https://x.com/rasbt/status/2133220068377157641",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 12,
-        "reply_count": 1,
-        "retweet_count": 0,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2132959432342421984",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-15T22:02:11.797000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Good initiative in favor of open-source AI https://t.co/bf815xYKk7",
-      "url": "https://x.com/rasbt/status/2132959432342421984",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 249,
-        "reply_count": 12,
-        "retweet_count": 52,
-        "quote_count": 3
-      }
-    },
-    {
-      "id": "2132948671872590082",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-15T21:19:26.301000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "𝗦𝗶𝗴𝗻 𝗮𝗻𝗱 𝘀𝗵𝗮𝗿𝗲. Ask Congress to reject the TRACE act as written.\nhttps://t.co/8mYxCDu3XY\n\n@MarkMcQuade @BanghuaZ @sophiamyang @opensauceAI @BlancheMinerva @TaliaRinger @eddankatz @IThinkIAgree @Shaughnessy119 @adi_baradwaj @AndrewYNg @istoica05 @dhh @rasbt @esrtweet",
-      "url": "https://x.com/rasbt/status/2132948671872590082",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 45,
-        "reply_count": 4,
-        "retweet_count": 8,
-        "quote_count": 3
-      }
-    },
-    {
-      "id": "2132895966264991800",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-15T17:50:00.305000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Honestly, I'd be curious to see how many of these AI-assisted cyberattacks could have been prevented by having half-decent security measures in place to begin with.\n\nI'd be much more concerned about well-funded groups with access to large GPU clusters and the resources to develop",
-      "url": "https://x.com/rasbt/status/2132895966264991800",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 344,
-        "reply_count": 58,
-        "retweet_count": 33,
-        "quote_count": 9
-      }
-    },
-    {
-      "id": "2132890429586612701",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-15T17:28:00.258000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "AI is a spectrum, and most of it is building bridges (metaphorically, and sometimes literally)",
-      "url": "https://x.com/rasbt/status/2132890429586612701",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 164,
-        "reply_count": 10,
-        "retweet_count": 14,
-        "quote_count": 1
-      }
-    },
-    {
-      "id": "2132859833208434885",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-15T15:26:25.513000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Dario said Jensen and Zuck don't fully understand AI. He's right. But he doesn't either!\n\nAnthropic spends its days pushing the frontier on the scariest corners of AI: cyber, recursive self improvement, bio wet labs. So when he says \"AI is dangerous\", what he means is https://t.co/4CfOI7KLTM",
-      "url": "https://x.com/rasbt/status/2132859833208434885",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 5103,
-        "reply_count": 218,
-        "retweet_count": 799,
-        "quote_count": 113
+        "like_count": 509,
+        "reply_count": 63,
+        "retweet_count": 37,
+        "quote_count": 11
       }
     }
   ]
