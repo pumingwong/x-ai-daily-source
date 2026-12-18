@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-17T03:28:07.773677Z",
-  "window_start": "2026-12-16T01:28:07.773677Z",
+  "generated_at": "2026-12-18T02:38:16.526834Z",
+  "window_start": "2026-12-17T00:38:16.526834Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 3,
+  "accounts_succeeded": 5,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -36,14 +36,6 @@
     {
       "username": "ilyasut",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "thsottiaux",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "bcherny",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
     }
   ],
   "account_results": [
@@ -57,7 +49,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 1,
+      "recent_count": 2,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -67,27 +59,239 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
+    },
+    {
+      "username": "thsottiaux",
+      "returned_count": 20,
+      "recent_count": 4,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "bcherny",
+      "returned_count": 20,
+      "recent_count": 6,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 1,
+  "tweet_count": 12,
   "tweets": [
     {
-      "id": "2133220068377157641",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-16T15:17:52.270000Z",
+      "id": "2133735828254077216",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-18T01:27:19.007000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Ok, the independent numbers are in: Kimi remains open-weight king for now, but the new DeepSeek V4.1 still leads in efficiency.\n\nThe best open source model is still 106 days behind the proprietary models’ frontier. https://t.co/uqHrvhfvOu",
-      "url": "https://x.com/rasbt/status/2133220068377157641",
+      "text": "So many tokens, such little time",
+      "url": "https://x.com/thsottiaux/status/2133735828254077216",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 509,
-        "reply_count": 63,
+        "like_count": 3239,
+        "reply_count": 1791,
+        "retweet_count": 89,
+        "quote_count": 154
+      }
+    },
+    {
+      "id": "2133642033437065443",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-17T19:14:36.580000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Send this to your admin",
+      "url": "https://x.com/thsottiaux/status/2133642033437065443",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1812,
+        "reply_count": 638,
+        "retweet_count": 72,
+        "quote_count": 17
+      }
+    },
+    {
+      "id": "2133637258947235851",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-17T18:55:38.253000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex.\n\nAdmins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent https://t.co/a8q7cyqpEu",
+      "url": "https://x.com/thsottiaux/status/2133637258947235851",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 545,
+        "reply_count": 51,
         "retweet_count": 37,
-        "quote_count": 11
+        "quote_count": 24
+      }
+    },
+    {
+      "id": "2133629545878319243",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-17T18:24:59.314000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language.\n\n@arvin and @bharat discuss how t…",
+      "url": "https://x.com/bcherny/status/2133629545878319243",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 251,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2133629401237741582",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-17T18:24:24.829000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @addyosmani: The path to an AI-native SDLC: where and how to start\n\nhttps://t.co/4tTEuuQKL8\n\nFrom June to September, merged PRs to the C…",
+      "url": "https://x.com/bcherny/status/2133629401237741582",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 86,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2133626124265816114",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-17T18:11:23.538000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "The path to an AI-native SDLC: where and how to start\n\nhttps://t.co/4tTEuuQKL8\n\nFrom June to September, merged PRs to the Claude Code codebase more than doubled. The share we had to revert fell by more than 40%. Here's how to start working towards that on your own team. https://t.co/TY0xRnMLkr",
+      "url": "https://x.com/bcherny/status/2133626124265816114",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 787,
+        "reply_count": 56,
+        "retweet_count": 86,
+        "quote_count": 6
+      }
+    },
+    {
+      "id": "2133620412135444647",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-17T17:48:41.660000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "A little clarification here: https://t.co/nxG0hVwjEr",
+      "url": "https://x.com/rasbt/status/2133620412135444647",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 6,
+        "reply_count": 0,
+        "retweet_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2133619835279925577",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-17T17:46:24.127000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Yesterday, I shared the figure (below) showing Kimi K3.1 Pro leading over DeepSeek-V4.1-Flash-1214.\n\nThis is based on the main Artificial Analysis index score and was meant to be a short and snappy post.\n\nHowever, some of you rightfully called out the compaction issues in their https://t.co/wLK9ieq34C",
+      "url": "https://x.com/rasbt/status/2133619835279925577",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 225,
+        "reply_count": 30,
+        "retweet_count": 17,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2133436434996760604",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-17T05:37:38.092000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @localghost: Astra 6.3 knows what I want to type even without a keyboard. Even if I hit the wrong keys and my fingers are in the wrong p…",
+      "url": "https://x.com/thsottiaux/status/2133436434996760604",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1466,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2133401345713725951",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-17T03:18:12.155000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @addyosmani: https://t.co/Snitu9xuYR",
+      "url": "https://x.com/bcherny/status/2133401345713725951",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 524,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2133392876956704898",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-17T02:44:33.046000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Another possible name for this: tech deflation",
+      "url": "https://x.com/bcherny/status/2133392876956704898",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 815,
+        "reply_count": 44,
+        "retweet_count": 13,
+        "quote_count": 5
+      }
+    },
+    {
+      "id": "2133385146942529738",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-17T02:13:50.067000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model",
+      "url": "https://x.com/bcherny/status/2133385146942529738",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 11439,
+        "reply_count": 808,
+        "retweet_count": 659,
+        "quote_count": 477
       }
     }
   ]
