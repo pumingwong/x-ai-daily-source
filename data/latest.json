@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-19T02:31:12.947811Z",
-  "window_start": "2026-12-18T00:31:12.947811Z",
+  "generated_at": "2026-12-20T02:15:09.002761Z",
+  "window_start": "2026-12-19T00:15:09.002761Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 4,
+  "accounts_succeeded": 3,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -40,6 +40,10 @@
     {
       "username": "thsottiaux",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "bcherny",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
     }
   ],
   "account_results": [
@@ -53,7 +57,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 3,
+      "recent_count": 5,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -63,70 +67,99 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
-    },
-    {
-      "username": "bcherny",
-      "returned_count": 20,
-      "recent_count": 0,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 3,
+  "tweet_count": 5,
   "tweets": [
     {
-      "id": "2133918364170965102",
+      "id": "2134341849586573628",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-18T13:32:38.961000Z",
+      "created_at": "2026-12-19T17:35:25.752000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "https://t.co/KRePb9sTZn",
-      "url": "https://x.com/rasbt/status/2133918364170965102",
+      "text": "Ah, there’s actually a setting for that https://t.co/EEyJhwehKe",
+      "url": "https://x.com/rasbt/status/2134341849586573628",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 1029,
-        "reply_count": 40,
-        "retweet_count": 131,
-        "quote_count": 16
+        "like_count": 215,
+        "reply_count": 8,
+        "retweet_count": 12,
+        "quote_count": 4
       }
     },
     {
-      "id": "2133771596959510650",
+      "id": "2134329771609764337",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-18T03:49:26.931000Z",
+      "created_at": "2026-12-19T16:47:26.138000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "RT @matthew_d_white: The EU AI Act has changed how AI models generate text, and I find myself in disagreement with the idea that legislatio…",
-      "url": "https://x.com/rasbt/status/2133771596959510650",
+      "text": "https://t.co/UlTTKyU8jM",
+      "url": "https://x.com/rasbt/status/2134329771609764337",
       "is_reply": false,
-      "is_retweet": true,
+      "is_retweet": false,
       "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 7,
+        "like_count": 389,
+        "reply_count": 13,
+        "retweet_count": 21,
         "quote_count": 0
       }
     },
     {
-      "id": "2133770998273175798",
+      "id": "2134293497880723888",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-18T03:47:04.193000Z",
+      "created_at": "2026-12-19T14:23:17.807000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "The EU AI Act has changed how AI models generate text, and I find myself in disagreement with the idea that legislation can affect the quality of model outputs.   \n\nThe grace period to implement watermarking expired two weeks ago so all first-party providers and third-party",
-      "url": "https://x.com/rasbt/status/2133770998273175798",
+      "text": "And here's the link: https://t.co/iiQhDrkokO",
+      "url": "https://x.com/rasbt/status/2134293497880723888",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 38,
-        "reply_count": 8,
-        "retweet_count": 7,
-        "quote_count": 2
+        "like_count": 32,
+        "reply_count": 0,
+        "retweet_count": 4,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "2134293493237362854",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-19T14:23:16.700000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "What a season so far! I put together a collection of highlights from the last few weeks on the LLM &amp; AI front in my new article, \"Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap\".\n\nIn particular, I'm covering the following 14 topics (with lots of figures, of https://t.co/ABJ9qCJJiX",
+      "url": "https://x.com/rasbt/status/2134293493237362854",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 605,
+        "reply_count": 62,
+        "retweet_count": 81,
+        "quote_count": 7
+      }
+    },
+    {
+      "id": "2134183019128947092",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-19T07:04:17.620000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "terrible. misanthropic.\n\nin my experience claude is already way too trigger happy blocking legit usage, so this is going to have an impact on more than just training models. officially this blocks *training research of any kind even small models* which is already bad enough.",
+      "url": "https://x.com/rasbt/status/2134183019128947092",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 3810,
+        "reply_count": 98,
+        "retweet_count": 288,
+        "quote_count": 43
       }
     }
   ]
