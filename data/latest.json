@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-21T02:32:02.354300Z",
-  "window_start": "2026-12-20T00:32:02.354300Z",
+  "generated_at": "2026-12-22T04:05:37.868214Z",
+  "window_start": "2026-12-21T02:05:37.868214Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 3,
+  "accounts_succeeded": 6,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -19,18 +19,6 @@
     },
     {
       "username": "GaryMarcus",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "ai_explorer25",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "maximelabonne",
-      "error": "HTTP 429：调用频率或月度额度已达到限制"
-    },
-    {
-      "username": "chipro",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
@@ -57,7 +45,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 1,
+      "recent_count": 2,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -67,27 +55,300 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
+    },
+    {
+      "username": "ai_explorer25",
+      "returned_count": 20,
+      "recent_count": 11,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "maximelabonne",
+      "returned_count": 20,
+      "recent_count": 2,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "chipro",
+      "returned_count": 20,
+      "recent_count": 0,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 1,
+  "tweet_count": 15,
   "tweets": [
     {
-      "id": "2134631401547002050",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-20T12:46:00.319000Z",
+      "id": "2135206188770013245",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-22T02:50:00.272000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "No time for a break :D. Friday night, Meta released their new Muse Glimmer 1.5 open-weight model, which took back the spot as the best &lt; 40B-parameter LLM from Qwen4 for local AI.\n\nThe architecture drawing was easy, because it’s identical to Muse Glimmer 1.0 except that they https://t.co/bQ3wqs2YJw",
-      "url": "https://x.com/rasbt/status/2134631401547002050",
+      "text": "the best 20 accounts to follow in AI:\n\n@karpathy = learn LLMs\n@steipete = learn openclaw\n@gregisenberg = learn startup ideas\n@rileybrown = learn vibecoding\n@corbin_braun = learn cursor\n@jackfriks = learn solo apps\n@levelsio = learn solo startups\n@marclou = learn solo startups",
+      "url": "https://x.com/ai_explorer25/status/2135206188770013245",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 798,
-        "reply_count": 134,
-        "retweet_count": 65,
-        "quote_count": 20
+        "like_count": 13,
+        "reply_count": 1,
+        "retweet_count": 2,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135103311263261173",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T20:01:12.363000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "This AI agent reads Reddit, LinkedIn and G2 and tells you who's ready to buy.\n\nHere's how to set it up 👇 https://t.co/hKFEssr8DA",
+      "url": "https://x.com/ai_explorer25/status/2135103311263261173",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 7,
+        "reply_count": 2,
+        "retweet_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135095560898232435",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T19:30:24.532000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "GPT-6.3 Astra is insane at finding your next customers while you sleep.\n\nIntroducing GPT-6.3 Astra for buyer signals.\n\nTry it at https://t.co/pDjxCwfTh4\n\n&gt; Spots people asking for recommendations\n&gt; Catches complaints about the tools they use\n&gt; Reads fresh G2 reviews, hot leads https://t.co/kDMETqNfzk",
+      "url": "https://x.com/ai_explorer25/status/2135095560898232435",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 224,
+        "reply_count": 25,
+        "retweet_count": 20,
+        "quote_count": 65
+      }
+    },
+    {
+      "id": "2135090979610952079",
+      "username": "maximelabonne",
+      "author_name": "Maxime Labonne",
+      "created_at": "2026-12-21T19:12:12.268000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "LFM3-1.7B now runs at 1,353 tokens/s with DFlash2 on M5 max\n\nI wonder what we could swa... do with it 👀",
+      "url": "https://x.com/maximelabonne/status/2135090979610952079",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 95,
+        "reply_count": 9,
+        "retweet_count": 9,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135087251596202401",
+      "username": "maximelabonne",
+      "author_name": "Maxime Labonne",
+      "created_at": "2026-12-21T18:57:23.440000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Today, we release 𝙻𝙵𝙼𝟹-𝙳𝙵𝚕𝚊𝚜𝚑𝟸, draft models for LFM3-1.7B and LFM3-VL-2B, built to accelerate text and vision-language generation on edge devices.\n\nWith a 4-bit quantized LFM3-1.7B, our custom inference engine reaches fast decode speeds, in a lossless manner:\n\n&gt; Apple https://t.co/9Gr7psx71y",
+      "url": "https://x.com/maximelabonne/status/2135087251596202401",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1781,
+        "reply_count": 62,
+        "retweet_count": 143,
+        "quote_count": 49
+      }
+    },
+    {
+      "id": "2135051075975782590",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T16:33:38.500000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "First patch ever on the Duke jersey, and it's an AI company. \nDuke gets a share of the company too, not just cash. Love that.\n @getserval is growing fast.",
+      "url": "https://x.com/ai_explorer25/status/2135051075975782590",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 8,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135044419984200010",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T16:07:11.588000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "When I was 8, I watched Duke play in March Madness at my grandparents' house. That’s when I decided where I would go to school.\n\nTonight, @getserval's logo will be on the @DukeMBB jersey as the Blue Devils play Texas Tech at MSG. We’re the first patch the jersey has ever carried.",
+      "url": "https://x.com/ai_explorer25/status/2135044419984200010",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 530,
+        "reply_count": 60,
+        "retweet_count": 72,
+        "quote_count": 54
+      }
+    },
+    {
+      "id": "2135017664552616300",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-21T14:20:52.596000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "3/3\nNow to compare Muse and Qwen4 with DFlash-2/MTP Qwen4 is still faster (but again, makes sense since it's an MoE): https://t.co/kKHIHxSUwl",
+      "url": "https://x.com/rasbt/status/2135017664552616300",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 6,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135017662145036702",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-21T14:20:52.022000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "2/3\nHowever, to be fair, we can also use the MTP module in Qwen4 for speculative decoding then, which also give a nice speed-up in Qwen4. A little bit less, but still: https://t.co/ih1UpMyzW2",
+      "url": "https://x.com/rasbt/status/2135017662145036702",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 10,
+        "reply_count": 1,
+        "retweet_count": 0,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134998311014957167",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T13:03:58.353000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Imagine your whole job is just traveling and posting about it\n\nWait that's half of tech twitter already. Except now someone pays for the flights",
+      "url": "https://x.com/ai_explorer25/status/2134998311014957167",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 152,
+        "reply_count": 1,
+        "retweet_count": 44,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134997256432706044",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T12:59:46.921000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "This is not a joke: we're (@hey_gyro) hiring someone to fly to 12 countries in 12 months, and get paid for it.\n\nApply by sending your funniest airport story, \napplications close Jan 5 → https://t.co/h430CtqGw6 https://t.co/sIQZoCSX7a",
+      "url": "https://x.com/ai_explorer25/status/2134997256432706044",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 182,
+        "reply_count": 25,
+        "retweet_count": 26,
+        "quote_count": 32
+      }
+    },
+    {
+      "id": "2134995333390500225",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T12:52:08.432000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "This is gold.\n\nA guy who's advised thousands of founders explains where the money is in AI in 2027.\n\nHe just gave it away completely free, save it for later https://t.co/uhZN6PAoyT",
+      "url": "https://x.com/ai_explorer25/status/2134995333390500225",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 257,
+        "reply_count": 3,
+        "retweet_count": 44,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134961148512583846",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T10:36:18.122000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @ai_explorer25: list of 15 best AI researchers on X:\n\n1. @karpathy — Andrej Karpathy\n2. @rasbt — Sebastian Raschka\n3. @AndrewYNg — Andre…",
+      "url": "https://x.com/ai_explorer25/status/2134961148512583846",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 72,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134887295698518331",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T05:42:50.239000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "10 engineers to follow to be up-to-date with agentic software development:\n\n@poteto (grokbot)\n@gakonst (paradigm)\n@simonw (datasette)\n@thdxr (opencode)\n@addyosmani (anthropic)\n@mitchellh (ghostty)\n@swyx (latent space)\n@trq212 (openai)\n@dabit3 (cognition)\n@ai_explorer25",
+      "url": "https://x.com/ai_explorer25/status/2134887295698518331",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 337,
+        "reply_count": 5,
+        "retweet_count": 39,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2134843800849916361",
+      "username": "ai_explorer25",
+      "author_name": "AI_Explorer",
+      "created_at": "2026-12-21T02:50:00.259000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "list of 15 best AI researchers on X:\n\n1. @karpathy — Andrej Karpathy\n2. @rasbt — Sebastian Raschka\n3. @AndrewYNg — Andrew Ng\n4. @drfeifei — Fei-Fei Li\n5. @demishassabis  — Demis Hassabis\n6. @GaryMarcus  — Gary Marcus\n7.  @ai_explorer25   — AI Explorer\n8.  @maximelabonne  — Maxime",
+      "url": "https://x.com/ai_explorer25/status/2134843800849916361",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 568,
+        "reply_count": 20,
+        "retweet_count": 72,
+        "quote_count": 6
       }
     }
   ]
