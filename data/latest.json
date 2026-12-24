@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-23T03:33:26.018010Z",
-  "window_start": "2026-12-22T01:33:26.018010Z",
+  "generated_at": "2026-12-24T03:38:23.355050Z",
+  "window_start": "2026-12-23T01:38:23.355050Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
@@ -30,7 +30,7 @@
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
-      "username": "bcherny",
+      "username": "chipro",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     }
   ],
@@ -45,19 +45,12 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 1,
+      "recent_count": 2,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
     {
       "username": "AndrewYNg",
-      "returned_count": 20,
-      "recent_count": 0,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "chipro",
       "returned_count": 20,
       "recent_count": 0,
       "timestamp_corrected_count": 0,
@@ -73,66 +66,271 @@
     {
       "username": "thsottiaux",
       "returned_count": 20,
-      "recent_count": 2,
+      "recent_count": 7,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "bcherny",
+      "returned_count": 13,
+      "recent_count": 5,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 3,
+  "tweet_count": 14,
   "tweets": [
     {
-      "id": "2135383098845962449",
+      "id": "2135896291360285087",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-22T14:32:58.921000Z",
+      "created_at": "2026-12-24T00:32:13.551000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "It's Xmas week, so I put together a little something for those of you who find my articles too long and technical :)\n\n(Finally started a podcast: https://t.co/IclmGcllc0)\n\nIt's for all the things I want to talk about in between my articles and courses. https://t.co/8kEbQD5JOw",
-      "url": "https://x.com/rasbt/status/2135383098845962449",
+      "text": "RT @GabrysPiotrek: Learning from great textbooks is such a pleasure. Loving Build a Reasoning Model (From Scratch) by @rasbt so far. https:…",
+      "url": "https://x.com/rasbt/status/2135896291360285087",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135894450614550969",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-24T00:24:54.683000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 350,
+        "like_count": 7308,
+        "reply_count": 1289,
+        "retweet_count": 348,
+        "quote_count": 243
+      }
+    },
+    {
+      "id": "2135893530501685493",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-24T00:21:15.311000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊 https://t.co/DJYlEApTG1",
+      "url": "https://x.com/thsottiaux/status/2135893530501685493",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 8202,
+        "reply_count": 383,
+        "retweet_count": 660,
+        "quote_count": 647
+      }
+    },
+    {
+      "id": "2135873593020199358",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-23T23:02:01.845000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "My dot knows my kind of humor https://t.co/0KP7iaLRVi",
+      "url": "https://x.com/thsottiaux/status/2135873593020199358",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1267,
+        "reply_count": 334,
+        "retweet_count": 28,
+        "quote_count": 14
+      }
+    },
+    {
+      "id": "2135857900375724350",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-23T21:59:40.427000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Learning from great textbooks is such a pleasure. Loving Build a Reasoning Model (From Scratch) by @rasbt so far. https://t.co/AfpguizkCO",
+      "url": "https://x.com/rasbt/status/2135857900375724350",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 37,
+        "reply_count": 4,
+        "retweet_count": 2,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135837162646167813",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-23T20:37:16.167000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Code can do it all in the hands of a skilled operator",
+      "url": "https://x.com/thsottiaux/status/2135837162646167813",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 2991,
+        "reply_count": 587,
+        "retweet_count": 103,
+        "quote_count": 24
+      }
+    },
+    {
+      "id": "2135836404206977379",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-23T20:34:15.341000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Wild what it takes to enjoy a slice of toast these days https://t.co/ctFRvhZrH7",
+      "url": "https://x.com/thsottiaux/status/2135836404206977379",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 3478,
+        "reply_count": 383,
+        "retweet_count": 113,
+        "quote_count": 57
+      }
+    },
+    {
+      "id": "2135835756379918367",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-23T20:31:40.887000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "RT @ClaudeDevs: Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another…",
+      "url": "https://x.com/bcherny/status/2135835756379918367",
+      "is_reply": false,
+      "is_retweet": true,
+      "public_metrics": {
+        "like_count": 0,
+        "reply_count": 0,
+        "retweet_count": 470,
+        "quote_count": 0
+      }
+    },
+    {
+      "id": "2135828462955081861",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-23T20:02:41.999000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another one, just ask Claude. It’ll message that project and bring the answer back to your chat.\n\nAvailable on Pro, Max and Ultra. https://t.co/JJjXGmjXYz",
+      "url": "https://x.com/bcherny/status/2135828462955081861",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 10323,
+        "reply_count": 435,
+        "retweet_count": 470,
+        "quote_count": 350
+      }
+    },
+    {
+      "id": "2135821806426837235",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-23T19:36:14.959000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Hope this was helpful! What are your tips for using Claude Code?",
+      "url": "https://x.com/bcherny/status/2135821806426837235",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 2047,
+        "reply_count": 223,
+        "retweet_count": 26,
+        "quote_count": 3
+      }
+    },
+    {
+      "id": "2135821804933611812",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-23T19:36:14.603000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "12/ I ask Claude for things that I think are too hard\n\nOk, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out!",
+      "url": "https://x.com/bcherny/status/2135821804933611812",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1634,
         "reply_count": 24,
-        "retweet_count": 35,
-        "quote_count": 1
+        "retweet_count": 43,
+        "quote_count": 13
       }
     },
     {
-      "id": "2135244540336316427",
-      "username": "thsottiaux",
-      "author_name": "Tibo",
-      "created_at": "2026-12-22T05:22:23.998000Z",
+      "id": "2135821781680509089",
+      "username": "bcherny",
+      "author_name": "Boris Cherny",
+      "created_at": "2026-12-23T19:36:09.059000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "https://t.co/rRzUsyFkV8",
-      "url": "https://x.com/thsottiaux/status/2135244540336316427",
+      "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes.",
+      "url": "https://x.com/bcherny/status/2135821781680509089",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 798,
-        "reply_count": 169,
-        "retweet_count": 23,
-        "quote_count": 10
+        "like_count": 44385,
+        "reply_count": 966,
+        "retweet_count": 3753,
+        "quote_count": 982
       }
     },
     {
-      "id": "2135243751832363451",
+      "id": "2135793003688288338",
       "username": "thsottiaux",
       "author_name": "Tibo",
-      "created_at": "2026-12-22T05:19:16.004000Z",
+      "created_at": "2026-12-23T17:41:47.851000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Daybreak users, what could we improve? Big or small.",
-      "url": "https://x.com/thsottiaux/status/2135243751832363451",
+      "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ",
+      "url": "https://x.com/thsottiaux/status/2135793003688288338",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 4524,
-        "reply_count": 3687,
-        "retweet_count": 94,
-        "quote_count": 76
+        "like_count": 13386,
+        "reply_count": 1036,
+        "retweet_count": 1002,
+        "quote_count": 769
+      }
+    },
+    {
+      "id": "2135597714704670741",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-23T04:45:47.329000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Imagine not having tried 6.3 Astra yet",
+      "url": "https://x.com/thsottiaux/status/2135597714704670741",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 11831,
+        "reply_count": 5619,
+        "retweet_count": 284,
+        "quote_count": 384
       }
     }
   ]
