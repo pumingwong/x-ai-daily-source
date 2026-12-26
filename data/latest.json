@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-25T03:19:03.857271Z",
-  "window_start": "2026-12-24T01:19:03.857271Z",
+  "generated_at": "2026-12-26T03:17:02.805352Z",
+  "window_start": "2026-12-25T01:17:02.805352Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
@@ -57,7 +57,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 1,
+      "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -70,25 +70,6 @@
     }
   ],
   "warnings": [],
-  "tweet_count": 1,
-  "tweets": [
-    {
-      "id": "2136103602318148023",
-      "username": "rasbt",
-      "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-24T14:16:00.335000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Merry Christmas! There's lots to be grateful for this year. For instance, we just got 3 great open-weight LLMs in recent weeks that run super well locally.\n\nMuse, for example, even exceeds the not-so-long-ago Fable 5 on some of them (e.g., AutomationBench-AA, DeepSWE 1.1, and https://t.co/4wuIto6GSe",
-      "url": "https://x.com/rasbt/status/2136103602318148023",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 1024,
-        "reply_count": 116,
-        "retweet_count": 108,
-        "quote_count": 20
-      }
-    }
-  ]
+  "tweet_count": 0,
+  "tweets": []
 }
