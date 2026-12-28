@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-27T02:45:33.946553Z",
-  "window_start": "2026-12-26T00:45:33.946553Z",
+  "generated_at": "2026-12-28T03:10:06.462710Z",
+  "window_start": "2026-12-27T01:10:06.462710Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 6,
+  "accounts_succeeded": 3,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -19,6 +19,18 @@
     },
     {
       "username": "GaryMarcus",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "ai_explorer25",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "maximelabonne",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "chipro",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
@@ -45,7 +57,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 0,
+      "recent_count": 1,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -55,210 +67,27 @@
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
-    },
-    {
-      "username": "ai_explorer25",
-      "returned_count": 20,
-      "recent_count": 10,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "maximelabonne",
-      "returned_count": 20,
-      "recent_count": 0,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "chipro",
-      "returned_count": 20,
-      "recent_count": 0,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 10,
+  "tweet_count": 1,
   "tweets": [
     {
-      "id": "2136869921095315862",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T17:01:04.969000Z",
+      "id": "2137203059608416596",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-27T15:04:51.380000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "@IpsionAI @AI_Nate_SA Try it out: https://t.co/2fg2s1rEDA",
-      "url": "https://x.com/ai_explorer25/status/2136869921095315862",
+      "text": "What a year!\n102 open-weight LLM releases in 2026.\n(More on this soon.) https://t.co/Sda1fV30g9",
+      "url": "https://x.com/rasbt/status/2137203059608416596",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 1,
-        "reply_count": 0,
-        "retweet_count": 0,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2136869664521355723",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T17:00:03.797000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "My biggest fear with AI agents is them sending something weird to real people. This one writes the draft and waits for you to say yes. That's how it should work.\n\n@IpsionAI @AI_Nate_SA \n\n #ad",
-      "url": "https://x.com/ai_explorer25/status/2136869664521355723",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 6,
-        "reply_count": 2,
-        "retweet_count": 1,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2136863174121152605",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T16:34:16.365000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Hercules huh\n\nguess all those credits went into the stuff nobody else wants to touch https://t.co/CxHDHcUDJW",
-      "url": "https://x.com/ai_explorer25/status/2136863174121152605",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 7,
-        "reply_count": 0,
-        "retweet_count": 0,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2136862104032510099",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T16:30:01.236000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "History remembers the greats. We remember what you built. 🤝🏻 \nIntroducing Emergent Unwrapped 2026, a look back at your year as a builder.\n\nUnwrap to see what kind of builder you really are: https://t.co/HKnzw7GWmu https://t.co/9NDjUDezqF",
-      "url": "https://x.com/ai_explorer25/status/2136862104032510099",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 155,
-        "reply_count": 28,
-        "retweet_count": 21,
-        "quote_count": 28
-      }
-    },
-    {
-      "id": "2136824587086364780",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T14:00:56.499000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Paid work gets buried in email. So we asked Ipsion, our AI agent, to sort a test inbox and draft a reply to the paid job.\n\nWe told it to send nothing until we said yes. Tell yours the same.\n\nWe tapped Send and the reply went out.\n\nHow to try it is in the first reply. https://t.co/nSrwZ7Qyy5",
-      "url": "https://x.com/ai_explorer25/status/2136824587086364780",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 5,
-        "reply_count": 4,
-        "retweet_count": 1,
-        "quote_count": 2
-      }
-    },
-    {
-      "id": "2136820577239200187",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T13:45:00.477000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "Apple CEO Tim Cook says neither a degree nor coding skills get you hired at Apple :\n\n\"People that code, People that don't\" . Even though he calls coding \"the only global language that we all share.\"\n\n Instead, he screens for three traits: collaboration rooted in deep belief that https://t.co/Ldnn968w3C",
-      "url": "https://x.com/ai_explorer25/status/2136820577239200187",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 16,
-        "reply_count": 2,
-        "retweet_count": 0,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2136801707866599643",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T12:30:01.668000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "STEVE JOBS GOT FIRED FROM APPLE.  \n\nThen he walked straight into MIT and dropped the most raw, unfiltered 60-minute business masterclass ever recorded.      \n  \nZero PR bullshit. Zero image to protect.        \n\nJust pure, brutal honesty from the man who built Apple once and was https://t.co/oxWL2FkHBC",
-      "url": "https://x.com/ai_explorer25/status/2136801707866599643",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 32,
-        "reply_count": 0,
-        "retweet_count": 6,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2136714464045281513",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T06:43:21.120000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "list of 15 best AI researchers on X:\n\n1. @karpathy — Andrej Karpathy\n2. @rasbt — Sebastian Raschka\n3. @AndrewYNg — Andrew Ng\n4. @drfeifei — Fei-Fei Li\n5. @demishassabis  — Demis Hassabis\n6. @GaryMarcus  — Gary Marcus\n7.  @ai_explorer25   — AI Explorer\n8.  @maximelabonne  — Maxime",
-      "url": "https://x.com/ai_explorer25/status/2136714464045281513",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 293,
-        "reply_count": 17,
-        "retweet_count": 47,
-        "quote_count": 3
-      }
-    },
-    {
-      "id": "2136709986655125645",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T06:25:33.627000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "RT @ai_explorer25: 10 engineers to follow to be up-to-date with agentic software development:\n\n@poteto (grokbot)\n@gakonst (paradigm)\n@simon…",
-      "url": "https://x.com/ai_explorer25/status/2136709986655125645",
-      "is_reply": false,
-      "is_retweet": true,
-      "public_metrics": {
-        "like_count": 0,
-        "reply_count": 0,
-        "retweet_count": 59,
-        "quote_count": 0
-      }
-    },
-    {
-      "id": "2136655740290965505",
-      "username": "ai_explorer25",
-      "author_name": "AI_Explorer",
-      "created_at": "2026-12-26T02:50:00.286000Z",
-      "created_at_source": "tweet_id_snowflake",
-      "timestamp_corrected": false,
-      "text": "10 engineers to follow to be up-to-date with agentic software development:\n\n@poteto (grokbot)\n@gakonst (paradigm)\n@simonw (datasette)\n@thdxr (opencode)\n@addyosmani (anthropic)\n@mitchellh (ghostty)\n@swyx (latent space)\n@trq212 (openai)\n@dabit3 (cognition)\n@ai_explorer25",
-      "url": "https://x.com/ai_explorer25/status/2136655740290965505",
-      "is_reply": false,
-      "is_retweet": false,
-      "public_metrics": {
-        "like_count": 825,
-        "reply_count": 37,
-        "retweet_count": 59,
-        "quote_count": 3
+        "like_count": 1777,
+        "reply_count": 144,
+        "retweet_count": 217,
+        "quote_count": 37
       }
     }
   ]
