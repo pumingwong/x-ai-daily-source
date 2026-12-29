@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-28T03:10:06.462710Z",
-  "window_start": "2026-12-27T01:10:06.462710Z",
+  "generated_at": "2026-12-29T04:51:08.529130Z",
+  "window_start": "2026-12-28T02:51:08.529130Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
@@ -73,21 +73,21 @@
   "tweet_count": 1,
   "tweets": [
     {
-      "id": "2137203059608416596",
+      "id": "2137562319932498005",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-27T15:04:51.380000Z",
+      "created_at": "2026-12-28T14:52:25.716000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "What a year!\n102 open-weight LLM releases in 2026.\n(More on this soon.) https://t.co/Sda1fV30g9",
-      "url": "https://x.com/rasbt/status/2137203059608416596",
+      "text": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.\n\n1. GQA: The default choice for smaller LLMs and still popular among large frontier models, including those from newer players.\n\n2. MLA: Increasingly the preferred choice for the largest https://t.co/KM3O304pEJ",
+      "url": "https://x.com/rasbt/status/2137562319932498005",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 1777,
-        "reply_count": 144,
-        "retweet_count": 217,
-        "quote_count": 37
+        "like_count": 882,
+        "reply_count": 96,
+        "retweet_count": 100,
+        "quote_count": 20
       }
     }
   ]
