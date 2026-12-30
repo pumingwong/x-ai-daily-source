@@ -2,8 +2,8 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-29T04:51:08.529130Z",
-  "window_start": "2026-12-28T02:51:08.529130Z",
+  "generated_at": "2026-12-30T03:41:07.794715Z",
+  "window_start": "2026-12-29T01:41:07.794715Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
@@ -57,7 +57,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 1,
+      "recent_count": 2,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -70,24 +70,42 @@
     }
   ],
   "warnings": [],
-  "tweet_count": 1,
+  "tweet_count": 2,
   "tweets": [
     {
-      "id": "2137562319932498005",
+      "id": "2137980827967660518",
       "username": "rasbt",
       "author_name": "Sebastian Raschka",
-      "created_at": "2026-12-28T14:52:25.716000Z",
+      "created_at": "2026-12-29T18:35:25.807000Z",
       "created_at_source": "tweet_id_snowflake",
       "timestamp_corrected": false,
-      "text": "Analyzing all the open-weight LLM releases, GQA is still the most popular attention choice.\n\n1. GQA: The default choice for smaller LLMs and still popular among large frontier models, including those from newer players.\n\n2. MLA: Increasingly the preferred choice for the largest https://t.co/KM3O304pEJ",
-      "url": "https://x.com/rasbt/status/2137562319932498005",
+      "text": "Little poll for my end-of-year review. What's the AI word or phrase of 2026?",
+      "url": "https://x.com/rasbt/status/2137980827967660518",
       "is_reply": false,
       "is_retweet": false,
       "public_metrics": {
-        "like_count": 882,
-        "reply_count": 96,
-        "retweet_count": 100,
-        "quote_count": 20
+        "like_count": 54,
+        "reply_count": 41,
+        "retweet_count": 4,
+        "quote_count": 5
+      }
+    },
+    {
+      "id": "2137965478236827950",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-29T17:34:26.146000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Turns out my best protection against Umber Finch was not opening the Claude Desktop app since March :) https://t.co/UdMRmlG6B2",
+      "url": "https://x.com/rasbt/status/2137965478236827950",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 432,
+        "reply_count": 51,
+        "retweet_count": 16,
+        "quote_count": 2
       }
     }
   ]
