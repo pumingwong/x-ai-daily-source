@@ -2,12 +2,12 @@
   "schema_version": 1,
   "status": "partial",
   "source": "XFlux user timeline API",
-  "generated_at": "2026-12-31T03:49:24.897987Z",
-  "window_start": "2026-12-30T01:49:24.897987Z",
+  "generated_at": "2027-01-01T03:57:19.197836Z",
+  "window_start": "2026-12-31T01:57:19.197836Z",
   "lookback_hours": 26,
   "timeline_limit_per_account": 20,
   "accounts_requested": 12,
-  "accounts_succeeded": 6,
+  "accounts_succeeded": 5,
   "failed_accounts": [
     {
       "username": "drfeifei",
@@ -30,7 +30,11 @@
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     },
     {
-      "username": "bcherny",
+      "username": "chipro",
+      "error": "HTTP 429：调用频率或月度额度已达到限制"
+    },
+    {
+      "username": "ilyasut",
       "error": "HTTP 429：调用频率或月度额度已达到限制"
     }
   ],
@@ -45,7 +49,7 @@
     {
       "username": "rasbt",
       "returned_count": 20,
-      "recent_count": 0,
+      "recent_count": 2,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     },
@@ -57,28 +61,130 @@
       "possibly_truncated": false
     },
     {
-      "username": "chipro",
-      "returned_count": 20,
-      "recent_count": 0,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
-      "username": "ilyasut",
-      "returned_count": 20,
-      "recent_count": 0,
-      "timestamp_corrected_count": 0,
-      "possibly_truncated": false
-    },
-    {
       "username": "thsottiaux",
       "returned_count": 20,
+      "recent_count": 4,
+      "timestamp_corrected_count": 0,
+      "possibly_truncated": false
+    },
+    {
+      "username": "bcherny",
+      "returned_count": 15,
       "recent_count": 0,
       "timestamp_corrected_count": 0,
       "possibly_truncated": false
     }
   ],
   "warnings": [],
-  "tweet_count": 0,
-  "tweets": []
+  "tweet_count": 6,
+  "tweets": [
+    {
+      "id": "2138805081932001443",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2027-01-01T01:10:43.266000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 20827,
+        "reply_count": 2767,
+        "retweet_count": 696,
+        "quote_count": 415
+      }
+    },
+    {
+      "id": "2138759663550452084",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-31T22:10:14.680000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "5pm PST",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 14946,
+        "reply_count": 2047,
+        "retweet_count": 572,
+        "quote_count": 517
+      }
+    },
+    {
+      "id": "2138705110570336332",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-31T18:33:28.236000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "On https://t.co/RE7nu6uPwL\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 11360,
+        "reply_count": 1551,
+        "retweet_count": 602,
+        "quote_count": 583
+      }
+    },
+    {
+      "id": "2138643564825575636",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-31T14:28:54.587000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "And here's the full article: https://t.co/tW3ONSEURG",
+      "url": "https://x.com/rasbt/status/2138643564825575636",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 118,
+        "reply_count": 3,
+        "retweet_count": 20,
+        "quote_count": 4
+      }
+    },
+    {
+      "id": "2138643560694157364",
+      "username": "rasbt",
+      "author_name": "Sebastian Raschka",
+      "created_at": "2026-12-31T14:28:53.602000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "Just finished writing “The State of LLMs 2026” (including my 5 predictions for 2027).\n\nWhat a year! There was a lot of ground to cover.\n\nHappy reading and Happy New Year! https://t.co/tA8jX7WpSE",
+      "url": "https://x.com/rasbt/status/2138643560694157364",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 1261,
+        "reply_count": 91,
+        "retweet_count": 189,
+        "quote_count": 31
+      }
+    },
+    {
+      "id": "2138488687654748540",
+      "username": "thsottiaux",
+      "author_name": "Tibo",
+      "created_at": "2026-12-31T04:13:28.992000Z",
+      "created_at_source": "tweet_id_snowflake",
+      "timestamp_corrected": false,
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "is_reply": false,
+      "is_retweet": false,
+      "public_metrics": {
+        "like_count": 67619,
+        "reply_count": 7310,
+        "retweet_count": 3057,
+        "quote_count": 2791
+      }
+    }
+  ]
 }
